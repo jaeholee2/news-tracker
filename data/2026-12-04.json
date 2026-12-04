@@ -1,5 +1,70 @@
 [
   {
+    "id": "f26a01ad9f04",
+    "title": "‘한지붕 두가족’ 부산·경남은행 통합 논의…노조는 “투쟁”",
+    "link": "https://www.joongang.co.kr/article/25484860",
+    "published_at": "2026-12-05T07:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/1272c980-ed70-4d72-8cd7-13da88f6870f.jpg"
+  },
+  {
+    "id": "66bb2e129b09",
+    "title": "SK하이닉스, 美 빅테크와 '메모리 동맹'…AI 주도권 굳힌다",
+    "link": "https://www.ziksir.com/news/articleView.html?idxno=155794",
+    "published_at": "2026-12-05T06:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.ziksir.com/news/thumbnail/202612/155794_175100_2947_v150.jpg"
+  },
+  {
+    "id": "42521fa681c5",
+    "title": "\"AI 경고 없어도 처방 검토는 약사 몫…약무 실무 지침 필요\"",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=423429",
+    "published_at": "2026-12-05T06:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.medipana.com/news/photo/202612/423429_331728_624.jpg"
+  },
+  {
+    "id": "9fa2b8bab458",
+    "title": "'탄원서' 쓰는 한국 vs '도덕성 조항' 꺼내는 영미… 공연계 위기 대응의...",
+    "link": "https://www.fnnews.com/news/202612050214269159",
+    "published_at": "2026-12-05T02:38:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.fnnews.com/resource/media/image/2026/11/27/202611272029011031_e.jpg"
+  },
+  {
+    "id": "f68d3f394038",
+    "title": "K 방산, 위성·통신·AI 결합…우주 패키지 수출해야",
+    "link": "https://www.sedaily.com/article/20123095?ref=naver",
+    "published_at": "2026-12-04T23:47:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/04/news-p.v1.20261204.786354bd5df64a3d9e4c214d73ab8c62_Z1.png"
+  },
+  {
     "id": "29bfaa4fff19",
     "title": "“위성이 스스로 판단하고 움직이는 시대” AI가 우주전쟁 판도 바꾼다",
     "link": "https://www.sedaily.com/article/20123085?ref=naver",
@@ -39,9 +104,9 @@
     "image": "https://wimg.sedaily.com/news/cms/2026/12/04/news-p.v1.20261204.68a4b291ec6f41a7adb47427c951c9d7_Z1.jpg"
   },
   {
-    "id": "ec44cb1fbb04",
-    "title": "젊은 오너 시대…‘70년대 후반’ 약진",
-    "link": "https://www.mk.co.kr/article/12220097",
+    "id": "fed1e18c1a3c",
+    "title": "전에 없던 피카소와 샤갈…큐레이팅의 힘 [김지은의 아트 레이더]",
+    "link": "https://www.mk.co.kr/article/12220223",
     "published_at": "2026-12-04T21:01:00+09:00",
     "sources": [
       "Naver"
@@ -52,9 +117,9 @@
     "image": "https://static.mk.co.kr/2025/economy/images/economy600600.png"
   },
   {
-    "id": "fed1e18c1a3c",
-    "title": "전에 없던 피카소와 샤갈…큐레이팅의 힘 [김지은의 아트 레이더]",
-    "link": "https://www.mk.co.kr/article/12220223",
+    "id": "ec44cb1fbb04",
+    "title": "젊은 오너 시대…‘70년대 후반’ 약진",
+    "link": "https://www.mk.co.kr/article/12220097",
     "published_at": "2026-12-04T21:01:00+09:00",
     "sources": [
       "Naver"
@@ -117,19 +182,6 @@
     "image": "https://cdn.livebiz.today/news/photo/202612/207278_209632_3110.jpg"
   },
   {
-    "id": "d852101505d0",
-    "title": "절세 수요 잡아라...증권가, ISA 고객 유치 경쟁 본격화",
-    "link": "https://www.econovill.com/news/articleView.html?idxno=759630",
-    "published_at": "2026-12-04T18:08:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.econovill.com/news/thumbnail/202612/759630_738182_028_v150.jpg"
-  },
-  {
     "id": "af809bc49ea1",
     "title": "구지은 전 아워홈 부회장 \"분쟁·약점 틈타 몸집 불리는 M&A…김승연 회...",
     "link": "https://news-s.kr/view.html?id=L2612030440045d7d",
@@ -141,6 +193,19 @@
       "한화시스템"
     ],
     "image": "https://www.suwonilbo.kr/img/write/p22c0466e371947451a1328c52cc30b68fbf69a08.jpg"
+  },
+  {
+    "id": "d852101505d0",
+    "title": "절세 수요 잡아라...증권가, ISA 고객 유치 경쟁 본격화",
+    "link": "https://www.econovill.com/news/articleView.html?idxno=759630",
+    "published_at": "2026-12-04T18:08:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.econovill.com/news/thumbnail/202612/759630_738182_028_v150.jpg"
   },
   {
     "id": "f822d25c25e6",
@@ -429,19 +494,6 @@
     "image": "https://cdn.nbntv.co.kr/news/photo/202612/4028470_304036_3913.jpg"
   },
   {
-    "id": "ef51bbf2e998",
-    "title": "한국국방반도체협회, 국회서 '국방반도체산업 성장 조건과 과제' 세미나...",
-    "link": "https://www.hankyung.com/article/202612040291O",
-    "published_at": "2026-12-04T16:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.hankyung.com/photo/202612/0D.46640066.1.jpg"
-  },
-  {
     "id": "73973f47f9b3",
     "title": "한국국방반도체협회, 국회서 국방반도체 산업 발전 세미나 개최",
     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319387",
@@ -455,17 +507,17 @@
     "image": "https://cdn.mediaus.co.kr/news/thumbnail/202612/319387_235070_324_v150.jpg"
   },
   {
-    "id": "9f1aa043d0e6",
-    "title": "[어바웃 삼성重] 해양 데이터센터 승부, 삼성전자와 '동맹 모드'",
-    "link": "https://www.bloter.net/news/articleView.html?idxno=680504",
-    "published_at": "2026-12-04T16:04:00+09:00",
+    "id": "ef51bbf2e998",
+    "title": "한국국방반도체협회, 국회서 '국방반도체산업 성장 조건과 과제' 세미나...",
+    "link": "https://www.hankyung.com/article/202612040291O",
+    "published_at": "2026-12-04T16:06:00+09:00",
     "sources": [
       "Naver"
     ],
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://cdn.bloter.net/news/thumbnail/202612/680504_295931_430_v150.jpg"
+    "image": "https://img.hankyung.com/photo/202612/0D.46640066.1.jpg"
   },
   {
     "id": "95a8dcc95952",
@@ -479,6 +531,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.bloter.net/news/thumbnail/202612/680483_295905_2741_v150.jpg"
+  },
+  {
+    "id": "9f1aa043d0e6",
+    "title": "[어바웃 삼성重] 해양 데이터센터 승부, 삼성전자와 '동맹 모드'",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=680504",
+    "published_at": "2026-12-04T16:04:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.bloter.net/news/thumbnail/202612/680504_295931_430_v150.jpg"
   },
   {
     "id": "9d5fa76b77e9",
@@ -572,19 +637,6 @@
     "image": "https://biz.chosun.com/resizer/v2/X32OH2CJTRAY5MK2B4UXV2HI4Q.jpg?auth=5aa6a673fea7dec433ea44d1e0f6ef92e0c3262ea020901aa424bd359c97b596&width=1200&height=630&smart=true"
   },
   {
-    "id": "11ba24404c87",
-    "title": "한국국방반도체협회, 국방반도체법 시행 앞두고 기술 자립 모색…국산...",
-    "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141561",
-    "published_at": "2026-12-04T15:44:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.e-science.co.kr/news/photo/202612/141561_74726_4239.jpg"
-  },
-  {
     "id": "4658cc9a6efe",
     "title": "금융권, 고용부 퇴직연금사업자 평가 우수사업자 선정·2027 동계 체험형...",
     "link": "https://www.wsobi.com/news/articleView.html?idxno=400169",
@@ -596,6 +648,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.wsobi.com/news/photo/202612/400169_200118_625.jpg"
+  },
+  {
+    "id": "11ba24404c87",
+    "title": "한국국방반도체협회, 국방반도체법 시행 앞두고 기술 자립 모색…국산...",
+    "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141561",
+    "published_at": "2026-12-04T15:44:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.e-science.co.kr/news/photo/202612/141561_74726_4239.jpg"
   },
   {
     "id": "3f35a219a030",
@@ -676,19 +741,6 @@
     "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511255_495670_2537_v150.jpg"
   },
   {
-    "id": "f8f5efe820e2",
-    "title": "포스팅 실패를 기회로 바꾸는 길···노시환, 단장과 만나고 감독과 통...",
-    "link": "https://sports.khan.co.kr/article/202612041423003?pt=nv",
-    "published_at": "2026-12-04T14:24:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://images.khan.co.kr/article/2026/12/04/news-p.v1.20261204.06d407e5d0f943e89ae9fedc0ec74b5f_P1.jpg"
-  },
-  {
     "id": "a28cbc3b6f32",
     "title": "유진투자증권 \"스페이스X 100만 위성 프로젝트 시동\"…인텔리안테크·우...",
     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511250",
@@ -700,6 +752,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511250_495665_2228_v150.jpg"
+  },
+  {
+    "id": "f8f5efe820e2",
+    "title": "포스팅 실패를 기회로 바꾸는 길···노시환, 단장과 만나고 감독과 통...",
+    "link": "https://sports.khan.co.kr/article/202612041423003?pt=nv",
+    "published_at": "2026-12-04T14:24:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://images.khan.co.kr/article/2026/12/04/news-p.v1.20261204.06d407e5d0f943e89ae9fedc0ec74b5f_P1.jpg"
   },
   {
     "id": "2270d9237e9c",
@@ -741,19 +806,6 @@
     "image": "https://img1.newsis.com/2026/12/01/NISI20261201_0002307362_web.jpg"
   },
   {
-    "id": "992fad3ef554",
-    "title": "유안타증권 \"비트코인 2년 만의 최저치\"…안랩·라온시큐어 반사이익 기...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511212",
-    "published_at": "2026-12-04T13:44:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511212_495639_4323_v150.jpg"
-  },
-  {
     "id": "9b8fecfbf5ba",
     "title": "'땡큐 금융위'…조지은號 라이나생명, 배당 빗장 풀리자 1,200억→3,000억...",
     "link": "https://www.lawissue.co.kr/view.php?ud=2026120413384762359817d053b9_12",
@@ -765,6 +817,19 @@
       "한화시스템"
     ],
     "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612041647230072509817d053b922076247211.jpg&nmt=12"
+  },
+  {
+    "id": "992fad3ef554",
+    "title": "유안타증권 \"비트코인 2년 만의 최저치\"…안랩·라온시큐어 반사이익 기...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511212",
+    "published_at": "2026-12-04T13:44:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511212_495639_4323_v150.jpg"
   },
   {
     "id": "8e3a5b1a9f22",
@@ -816,20 +881,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "http://news.kbs.co.kr/data/news/title_image/newsmp4/news12/2026/12/04/290_8730302.jpg"
-  },
-  {
-    "id": "3cd354d74ab1",
-    "title": "AI 업은 K-스마트시티, 중남미 도시문제 해법 들고 시장 공략",
-    "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102575",
-    "published_at": "2026-12-04T12:38:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://weeklytrade.co.kr/PEG/17963553916815.jpg"
+    "image": ""
   },
   {
     "id": "ca399888ea40",
@@ -843,6 +895,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511182_495609_3533_v150.jpg"
+  },
+  {
+    "id": "3cd354d74ab1",
+    "title": "AI 업은 K-스마트시티, 중남미 도시문제 해법 들고 시장 공략",
+    "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102575",
+    "published_at": "2026-12-04T12:38:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://weeklytrade.co.kr/PEG/17963553916815.jpg"
   },
   {
     "id": "444e264e4be0",
@@ -871,32 +936,6 @@
     "image": "https://image.dongascience.com/Photo/2026/12/17963481570532.jpeg"
   },
   {
-    "id": "daff4c6b69a2",
-    "title": "우주청, '한국판 팰콘9' 엔진 개발계획 점검",
-    "link": "https://www.newsis.com/view/NISX20261204_0003895793",
-    "published_at": "2026-12-04T12:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img1.newsis.com/2025/05/27/NISI20250527_0001853210_web.jpg"
-  },
-  {
-    "id": "6dd2844302b3",
-    "title": "달 착륙선 자력 발사 겨냥···우주청 '80톤급 메탄 엔진' 개발 점검",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500737",
-    "published_at": "2026-12-04T12:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2500737_1348616_5353_v150.jpg"
-  },
-  {
     "id": "ddbf685b2193",
     "title": "달 착륙선 쏠 '80톤급 메탄 엔진' 개발 속도…7~8일 예비설계 점검",
     "link": "https://view.asiae.co.kr/article/2026120411431470702",
@@ -908,32 +947,6 @@
       "한화시스템"
     ],
     "image": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news_2026.png"
-  },
-  {
-    "id": "37e732e88fa8",
-    "title": "압트, 720마력 플러그인 하이브리드 컴플릿카 ‘RS5-R’ 공개…130대 한...",
-    "link": "https://www.sportsseoul.com/news/read/1654336?ref=naver",
-    "published_at": "2026-12-04T11:58:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://file.sportsseoul.com/news/cms/2026/12/04/news-p.v1.20261204.c444fd00eb014506938b1867a4dc395b_T1.jpg"
-  },
-  {
-    "id": "a045b0f36644",
-    "title": "해남 400MW 태양광 발전소에 AI 도입…부지 확보 10년 만에 1500억원 구축...",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218096",
-    "published_at": "2026-12-04T11:40:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.aitimes.com/news/photo/202612/218096_222534_2217.jpg"
   },
   {
     "id": "a59e6c8134a0",
