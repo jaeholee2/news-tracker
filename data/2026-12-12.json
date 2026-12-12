@@ -1,5 +1,70 @@
 [
   {
+    "id": "570ddc905121",
+    "title": "계양구 아파트 한 동서 5채, 1.2억부터…인천 아파트 추천 경매",
+    "link": "https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121002953.html",
+    "published_at": "2026-12-13T06:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.chosun.com/sitedata/image/202612/10/2026121002950_0.jpg"
+  },
+  {
+    "id": "5798b3c74cd0",
+    "title": "韓투수 구속이 160.3km→1년 뒤 ML행 진짜 가능할까, 102승 레전드 외인...",
+    "link": "http://www.osen.co.kr/article/G1112922601",
+    "published_at": "2026-12-12T19:12:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "http://file.osen.co.kr/article_thumb/2026/12/12/202612121517775731_6b1cf4820b516_300x.jpg"
+  },
+  {
+    "id": "120adb2884da",
+    "title": "정형돈 \"아내 美 병원서 10분 진료에 60만 원\"…타일러 \"정식 검사했으...",
+    "link": "https://www.tvreport.co.kr/entertainment/article/1098147/",
+    "published_at": "2026-12-12T15:46:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": ""
+  },
+  {
+    "id": "3b8700b604b9",
+    "title": "美 야간거래 첫주 53조 달성…반도체·레버리지 ETF ‘뭉칫돈’",
+    "link": "https://www.dailian.co.kr/news/view/1726584/?sc=Naver",
+    "published_at": "2026-12-12T14:44:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdnimage.dailian.co.kr/news/202612/news_1797054160289_1726584_m_1.jpg"
+  },
+  {
+    "id": "637178dc52e3",
+    "title": "순천 방산 육성, 지역기업 매출과 일자리로 가는 길",
+    "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76859",
+    "published_at": "2026-12-12T14:24:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.newswhoplus.com/news/thumbnail/202612/76859_117427_5810_v150.jpg"
+  },
+  {
     "id": "b8527d85ea51",
     "title": "'수주 잔고 100조' 연내 재진입 가능할까…K-방산, 막판 빅딜 총력",
     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906362",
@@ -143,19 +208,6 @@
     "image": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1434704_1612298_5549_v150.jpg"
   },
   {
-    "id": "aeba5fd3f2b8",
-    "title": "[랜섬웨어, 볼모 잡힌 K산업③] 기업 혼자선 못 막아…사이버 방어망 시...",
-    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734428",
-    "published_at": "2026-12-12T07:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.ebn.co.kr/news/thumbnail/202612/1734428_771366_4551_v150.jpg"
-  },
-  {
     "id": "5e7c55b70c6a",
     "title": "[메가캐리어 시대①] 통합 대한항공 출범 임박… 하늘길·환승망 두 배로",
     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733151",
@@ -167,6 +219,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.the-biz.co.kr/news/photo/202612/733151_941123_1433.jpg"
+  },
+  {
+    "id": "aeba5fd3f2b8",
+    "title": "[랜섬웨어, 볼모 잡힌 K산업③] 기업 혼자선 못 막아…사이버 방어망 시...",
+    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734428",
+    "published_at": "2026-12-12T07:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.ebn.co.kr/news/thumbnail/202612/1734428_771366_4551_v150.jpg"
   },
   {
     "id": "a90c4b251c91",
@@ -465,7 +530,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://www.taxtimes.co.kr/data/photos/20261250/art_17969783413436_ccca56.jpg"
   },
   {
     "id": "9d785864b620",
@@ -491,7 +556,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://cdn.techm.kr/news/thumbnail/202612/158283_227721_3921_v150.jpg"
   },
   {
     "id": "c9d5b8b5d275",
@@ -598,84 +663,6 @@
     "image": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/11/2026121115524304493_l.png"
   },
   {
-    "id": "893322746b46",
-    "title": "전력거래소, 국내 첫 태양광 단지 제어기 개발·전압제어 원격시험 성공",
-    "link": "https://zdnet.co.kr/view/?no=20261211155411",
-    "published_at": "2026-12-11T15:55:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://image.zdnet.co.kr/2024/01/23/8d702e15304fd7581950ec38943c5b15.jpg"
-  },
-  {
-    "id": "ad53ac325557",
-    "title": "[오늘의증시] '또 검은 금요일' 삼전닉스 폭락에 '패닉'...5000피 후퇴",
-    "link": "https://economist.co.kr/article/view/ecn202612110041",
-    "published_at": "2026-12-11T15:54:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://economist.co.kr/data/ecn/image/2026/12/11/ecn20261211000065.800x.0.jpg"
-  },
-  {
-    "id": "eeefcea26296",
-    "title": "\"우주 데이터센터 '발전소' 잡아라\"…우주용 태양광 선점 경쟁",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=03237366645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "published_at": "2026-12-11T15:53:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121100863.jpg"
-  },
-  {
-    "id": "87aa6f1362ab",
-    "title": "재벌로 튄 '2026 투자 손실' 불똥, 그래도 '유리알 상장사'는 있다 [뉴스...",
-    "link": "http://www.newswell.co.kr/news/articleView.html?idxno=24481",
-    "published_at": "2026-12-11T15:50:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "http://www.newswell.co.kr/news/thumbnail/202612/24481_38819_4410_v150.jpg"
-  },
-  {
-    "id": "0a4fd64b9aeb",
-    "title": "[중화학 ON] 두산, 태국 CCL 공장 착공 外",
-    "link": "https://dealsite.co.kr/articles/174531",
-    "published_at": "2026-12-11T15:32:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/11/f31f81df93c541bc952ec530474b6140/thumb.jpg"
-  },
-  {
-    "id": "92652d07d8fc",
-    "title": "한국투자금융지주, 카디프생명 인수…현대해상, 자동차보험 데이터 기반...",
-    "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206873",
-    "published_at": "2026-12-11T15:30:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.sisaon.co.kr/news/photo/202612/206873_310529_824.jpg"
-  },
-  {
     "id": "fd333e799c96",
     "title": "연세대, 5G 특화망·상용망 연동 AI-RAN 실증…6G 국제 공동연구 병행",
     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198179",
@@ -688,19 +675,6 @@
       "5G 특화망"
     ],
     "image": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7198179_258549_539_v150.jpg"
-  },
-  {
-    "id": "c2a9831c8b0b",
-    "title": "연세대, ‘5G 특화망’ 상용망 연동 기술 실증",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KblBrQmxuQWUxeGhiaC1OZ0tPQWlGRGZnU0RqZWNMaUl0NXdfSnZSdlFyUDBqLWJPckNtRUhQLXozc2lZVGo5ZnhQWC1iT1ZI?oc=5",
-    "published_at": "2026-12-10T10:33:37+00:00",
-    "sources": [
-      "뉴스미터"
-    ],
-    "keywords": [
-      "5G 특화망"
-    ],
-    "image": ""
   },
   {
     "id": "a864b9cc5620",
