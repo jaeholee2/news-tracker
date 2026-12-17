@@ -1,5 +1,83 @@
 [
   {
+    "id": "b06684d40e31",
+    "title": "[2026 산업 10대 뉴스] 반도체·K소비재 슈퍼사이클·AI대전환…성과급 ...",
+    "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770753",
+    "published_at": "2026-12-18T06:16:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.consumernews.co.kr/news/thumbnail/202612/770753_322874_4546_v150.jpg"
+  },
+  {
+    "id": "24536ad9f310",
+    "title": "한전기술, 10년 기술 집약한 '반디'…해양 에너지 시장 개척 나선다",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007343",
+    "published_at": "2026-12-18T06:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img.asiatoday.co.kr/file/2026y/12m/17d/2026121701001342000073431.jpg"
+  },
+  {
+    "id": "4f887131a1b0",
+    "title": "[2026 조선·철강 10대 뉴스] 북미 확장·친환경 전환…파업·분쟁 진통",
+    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307398",
+    "published_at": "2026-12-18T06:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.financialpost.co.kr/news/photo/202612/307398_415405_4025.jpg"
+  },
+  {
+    "id": "2487214a7d4c",
+    "title": "미국 암호화폐주 들썩이자 국내 증시 어디로…두나무·보안·전력주 살...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515469",
+    "published_at": "2026-12-18T04:56:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515469_499645_5357_v150.jpg"
+  },
+  {
+    "id": "26e37a03d967",
+    "title": "[제6회 국방로봇학회 학술대회] 16일부터 18일까지 제주에서 역대 최대...",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50171",
+    "published_at": "2026-12-18T03:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.irobotnews.com/news/photo/202612/50171_106593_4347.jpg"
+  },
+  {
+    "id": "1d9a673a7b7a",
+    "title": "컴퍼니 오브 히어로즈, 데피니티브 에디션 2월 나온다",
+    "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785892",
+    "published_at": "2026-12-18T02:48:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.gamemeca.com/gmdata/0001/785/892/gm889861_thumb_____.webp"
+  },
+  {
     "id": "01fb3f80873d",
     "title": "CSIS \"러시아 북극 LNG 제재 강화하고 쇄빙선 수리 차단해야\"",
     "link": "https://www.tokenpost.kr/news/economy/457105",
@@ -218,7 +296,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002123200222741.jpg"
+    "image": ""
   },
   {
     "id": "6f22a0775971",
@@ -244,7 +322,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://img.wowtv.co.kr/nrcs/production/images/20261217/20261217_125e102b4f274bab9a5e6983b0e1b50d.jpg"
   },
   {
     "id": "43c7a310e3ab",
@@ -309,7 +387,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "//kookbang.dema.mil.kr/newspaper/tmplat/upload/20261217/thumb1/BBS_202612170438337280.jpg"
   },
   {
     "id": "dfecb78ecb4f",
@@ -544,12 +622,12 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://www.greened.kr/news/photo/202612/357842_410442_318.jpg"
+    "image": "https://cdn.greened.kr/news/photo/202612/357842_410442_318.jpg"
   },
   {
-    "id": "a90fd04988cb",
+    "id": "69ceef33e379",
     "title": "'답하는 AI' 넘어 '일하는 AI'…CES 2027 휩쓸 키워드는",
-    "link": "https://www.mt.co.kr/future/2026/12/17/2026121513443144299",
+    "link": "https://www.mt.co.kr/future/2026/12/18/2026121513443144299",
     "published_at": "2026-12-17T15:30:00+09:00",
     "sources": [
       "Naver"
@@ -586,19 +664,6 @@
     "image": "https://img.etnews.com/news/article/2026/12/17/news-p.v1.20261217.d09691f3c0264843956502785abc32e1_P1.jpg"
   },
   {
-    "id": "826ef7e81712",
-    "title": "[특징주] 세미파이브, 美 반도체 훈풍·ASIC 수주 기대감에 4거래일 연속...",
-    "link": "https://www.widedaily.com/news/articleView.html?idxno=306614",
-    "published_at": "2026-12-17T15:20:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.widedaily.com/news/thumbnail/202612/306614_313971_1820_v150.jpg"
-  },
-  {
     "id": "41947eaa553b",
     "title": "‘미래기술 전략포럼 4차’ 22일 개최…기술 변화와 미래 전략 논의",
     "link": "https://view.asiae.co.kr/article/2026121715190277790",
@@ -610,6 +675,19 @@
       "한화시스템"
     ],
     "image": "https://cphoto.asiae.co.kr/listimglink/1/2026121715181250380_1797488293.jpg"
+  },
+  {
+    "id": "826ef7e81712",
+    "title": "[특징주] 세미파이브, 美 반도체 훈풍·ASIC 수주 기대감에 4거래일 연속...",
+    "link": "https://www.widedaily.com/news/articleView.html?idxno=306614",
+    "published_at": "2026-12-17T15:20:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.widedaily.com/news/thumbnail/202612/306614_313971_1820_v150.jpg"
   },
   {
     "id": "3142966f9142",
@@ -677,19 +755,6 @@
     "image": "https://img.seoul.co.kr//img/upload/2026/12/17/SSC_20261217150712_O2.jpg.webp"
   },
   {
-    "id": "255cf5247947",
-    "title": "연말 배당 기대감 흐려진다 … 배당기준일 분산에 투자자 셈법 복잡",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750257.html",
-    "published_at": "2026-12-17T15:02:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://image.newdaily.co.kr/site/data/img/2026/12/17/2026121750257_0.jpg?u=20261217150211"
-  },
-  {
     "id": "45b00e1bb106",
     "title": "메리츠증권, '모음'에 트레이딩뷰 차트 도입…BNK금융, MSCI ESG 평가 최고...",
     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207049",
@@ -701,84 +766,6 @@
       "한화시스템"
     ],
     "image": "https://cdn.sisaon.co.kr/news/photo/202612/207049_310775_4917.png"
-  },
-  {
-    "id": "8978e374ed70",
-    "title": "[인터뷰] 최하위 수모 딛고 남은 '두두'와 돌아온 '유칼'… DNS 새 상체의...",
-    "link": "https://www.inven.co.kr/webzine/news/?news=324702",
-    "published_at": "2026-12-17T15:01:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://static.inven.co.kr/column/2026/12/17/news/i1886590482.jpg"
-  },
-  {
-    "id": "dbada5b38efa",
-    "title": "[주목 e-AI] \"'AI Everywhere' 실전 전환\" 미래에셋생명…\"보험심사·고객...",
-    "link": "https://www.economytalk.kr/news/articleView.html?idxno=425958",
-    "published_at": "2026-12-17T14:46:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.economytalk.kr/news/photo/202612/425958_235230_459.png"
-  },
-  {
-    "id": "0e39bc15395e",
-    "title": "[Invest]하이닉스 덕에 사상 최대인데…SK㈜, 간판값 계약 1년으로 줄인...",
-    "link": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780114.html",
-    "published_at": "2026-12-17T14:44:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.investchosun.com/site/data/img_dir/2026/12/17/2026121780112_0.png"
-  },
-  {
-    "id": "28357cf806d0",
-    "title": "'전자공단' 넘어 'K-방산 심장'으로… 구미, 2027년 이후 미래 먹거리 키...",
-    "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313450",
-    "published_at": "2026-12-17T14:44:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.thebk.co.kr/news/photo/202612/313450_83863_4113.jpg"
-  },
-  {
-    "id": "895bce5132ee",
-    "title": "대한항공·LG유플·카뱅 등 국내 기업 20여곳, 글로벌 AI 에이전트 표준...",
-    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322303",
-    "published_at": "2026-12-17T14:44:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.wolyo.co.kr/news/photo/202612/322303_232448_414.jpg"
-  },
-  {
-    "id": "bd8a8853da90",
-    "title": "[2026 건설 결산①] 정비사업은 잔치 해외수주는 한파…폐업도 역대 최...",
-    "link": "https://www.newspost.kr/news/articleView.html?idxno=228541",
-    "published_at": "2026-12-17T14:42:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.newspost.kr/news/thumbnail/202612/228541_231187_3838_v150.jpg"
   },
   {
     "id": "bfdfecc8eb6b",
