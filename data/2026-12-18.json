@@ -1,5 +1,31 @@
 [
   {
+    "id": "20d2a13ece15",
+    "title": "데이터는 물감, AI는 붓…미디어 아트로 피어난 NASA 60년 기록",
+    "link": "https://www.joongang.co.kr/article/25488948",
+    "published_at": "2026-12-19T00:33:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://pds.joongang.co.kr/news/component/joongang_sunday/202612/19/508989a5-3291-460e-bed6-418ebce57d89.jpg"
+  },
+  {
+    "id": "8064d97a273b",
+    "title": "6년 맴돌다 합친 대한항공·아시아나…민낯 드러낸 ‘이동걸式’ 해법[...",
+    "link": "https://biz.heraldcorp.com/article/10974461?ref=naver",
+    "published_at": "2026-12-19T00:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.a6e9b7dd7a964f6fa95c92dceb1785d3_P1.png"
+  },
+  {
     "id": "773a256a437d",
     "title": "UNIST, 해군·해병대 맞춤형 AI 연구 첫해 성과 공개",
     "link": "https://www.kmib.co.kr/article/20261218500617",
@@ -104,19 +130,6 @@
     "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261218171456008550d0a8833aad1230188205.jpg&nmt=23"
   },
   {
-    "id": "99340bd75921",
-    "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부...",
-    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276674",
-    "published_at": "2026-12-18T17:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.asiaa.co.kr/news/photo/202612/276674_299720_839.jpg"
-  },
-  {
     "id": "aa6e2a55632d",
     "title": "HMM·삼성重, 공정위 CP 평가 나란히 'AA'… 해운·조선업계 준법경영 강...",
     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733741",
@@ -130,6 +143,19 @@
     "image": "https://cdn.the-biz.co.kr/news/photo/202612/733741_942020_4043.jpg"
   },
   {
+    "id": "99340bd75921",
+    "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부...",
+    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276674",
+    "published_at": "2026-12-18T17:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.asiaa.co.kr/news/photo/202612/276674_299720_839.jpg"
+  },
+  {
     "id": "a72c896a5263",
     "title": "[증권 투데이] 토스증권, 장애인 일자리 창출에 2000만원 기부 外",
     "link": "https://news.dealsitetv.com/articles/180268",
@@ -140,7 +166,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://d2bexvqicvt1jy.cloudfront.net/photos/2026/12/18/0f8defd5eb674fc0b2a0f45e3c9c9a43/thumb.jpg"
   },
   {
     "id": "1efcb3d3b267",
@@ -400,7 +426,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/18/5b15486f2db549c9b08327167ee9e7be/thumb.jpg"
   },
   {
     "id": "39b112375b84",
@@ -455,6 +481,19 @@
     "image": "https://www.hellot.net/data/photos/20261251/art_17975605529751_b8d043.jpg"
   },
   {
+    "id": "cc47fefe11ed",
+    "title": "온라인플랫폼 동반성장 첫 시범평가서 땡겨요·네이버 우수 선정",
+    "link": "https://www.yna.co.kr/view/AKR20261218067600030?input=1195m",
+    "published_at": "2026-12-18T11:10:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img1.yna.co.kr/photo/yna/YH/2024/10/31/PYH2024103112300001300_P4.jpg"
+  },
+  {
     "id": "95b9feac1845",
     "title": "동원개발, ‘문수로 비스타 더파크’ 잔여세대 선착순 계약 진행",
     "link": "https://www.sentv.co.kr/article/view/sentv202612180070",
@@ -466,20 +505,6 @@
       "한화시스템"
     ],
     "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/18/sentv20261218000066.jpg"
-  },
-  {
-    "id": "cc47fefe11ed",
-    "title": "온라인플랫폼 동반성장 첫 시범평가서 땡겨요·네이버 우수 선정",
-    "link": "https://www.yna.co.kr/view/AKR20261218067600030?input=1195m",
-    "published_at": "2026-12-18T11:10:00+09:00",
-    "sources": [
-      "Naver",
-      "연합뉴스"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img1.yna.co.kr/photo/yna/YH/2024/10/31/PYH2024103112300001300_P4.jpg"
   },
   {
     "id": "5eb7e192f615",
@@ -690,45 +715,6 @@
     "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515533_499702_2719_v150.jpg"
   },
   {
-    "id": "aca0cdeb265a",
-    "title": "한국형 양자컴 개발에 990억 투입···\"2029년 완제품 2대 만든다\"",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505540",
-    "published_at": "2026-12-18T08:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2505540_1353910_3724_v150.jpg"
-  },
-  {
-    "id": "b98115083410",
-    "title": "[AP 미디어동향 12월 3주] MBN, 역대 최고점으로 종편 재승인",
-    "link": "https://www.apnews.kr/news/articleView.html?idxno=3054275",
-    "published_at": "2026-12-18T08:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.apnews.kr/news/thumbnail/fee/202612/3054275_89046_827_v150.jpg"
-  },
-  {
-    "id": "e3ebf2fb9877",
-    "title": "[2026 결산-과기·IT] AI가 키운 기회와 위협…'모두의 AI' 출시·금융권...",
-    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906741",
-    "published_at": "2026-12-18T08:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.newsworks.co.kr/news/photo/202612/906741_909761_3446.jpg"
-  },
-  {
     "id": "bfdfecc8eb6b",
     "title": "산단공, ‘AX 테크데이’ 개최…내년 엣지 AIDC 2곳·5G 특화망 3곳 이상...",
     "link": "https://www.ekn.kr/web/view.php?key=20261215023383741",
@@ -740,18 +726,5 @@
       "5G 특화망"
     ],
     "image": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261215.89be9a6c339f494ab74da7831cbee97d_R.png"
-  },
-  {
-    "id": "fd99556b57c7",
-    "title": "산단공, ‘AX 테크데이’ 개최…내년 엣지 AIDC 2곳·5G 특화망 3곳 이상 추가 구축",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lT2plNk11VHRwMHZRVnlDQWZtYkZNR2NHeG44NlJ4bS1FNWNiYkVaSE5aZUtHVWpoYmszM05oTnFxTWF4VHNtTGpLRldDVjNVZy0xdHAtQkt2QVE?oc=5",
-    "published_at": "2026-12-15T08:37:23+00:00",
-    "sources": [
-      "에너지경제신문"
-    ],
-    "keywords": [
-      "5G 특화망"
-    ],
-    "image": ""
   }
 ]
