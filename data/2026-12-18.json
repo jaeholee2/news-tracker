@@ -1,5 +1,70 @@
 [
   {
+    "id": "e6c895989e61",
+    "title": "삼성·SK·LG에 쏠린 보안 예산…기업별 격차 뚜렷",
+    "link": "https://theviewers.co.kr/View.aspx?No=4355169",
+    "published_at": "2026-12-19T08:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.coenworks.com/Files/30/News/202612/7842_20261212014044789.jpg"
+  },
+  {
+    "id": "776562742e11",
+    "title": "中 태양광 수입 사상 최대 전망… 탈석탄 과실 독식하나",
+    "link": "https://www.chosun.com/economy/industry-company/2026/12/19/AGRRDVCYKNFQNGWZ6SR4CPDLSE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published_at": "2026-12-19T07:54:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.chosun.com/resizer/v2/IGPCNWW4BFCT7OB2IDDK5455UI.jpg?auth=d5977b72f116f0dadb50bc227a10eefe198bca3453d2a0d73038b9ef5506c767&width=1200&height=630&smart=true"
+  },
+  {
+    "id": "b1f4e33b9486",
+    "title": "'트럼프 사저' 마러라고서 한미정상회담...핵심 의제는? [한미정상회담...",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612190718396246",
+    "published_at": "2026-12-19T07:18:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.ytn.co.kr/general/jpg/2026/1219/202612190718396246_t.jpg"
+  },
+  {
+    "id": "61147cfea936",
+    "title": "[2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화",
+    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895982",
+    "published_at": "2026-12-19T06:16:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/895982_923420_1130_v150.jpg"
+  },
+  {
+    "id": "2f19490d9a1c",
+    "title": "닷새 만에 직장인 1년 연봉 버는 야구스타…합리적 투자인가, 기형적 돈...",
+    "link": "https://www.hankookilbo.com/news/article/A2026121812480003892?did=NA",
+    "published_at": "2026-12-19T04:30:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://newsimg.hankookilbo.com/2026/12/18/d197c7ca-6864-4044-98d5-06cf86b9ce90.jpg"
+  },
+  {
     "id": "20d2a13ece15",
     "title": "데이터는 물감, AI는 붓…미디어 아트로 피어난 NASA 60년 기록",
     "link": "https://www.joongang.co.kr/article/25488948",
@@ -130,19 +195,6 @@
     "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261218171456008550d0a8833aad1230188205.jpg&nmt=23"
   },
   {
-    "id": "aa6e2a55632d",
-    "title": "HMM·삼성重, 공정위 CP 평가 나란히 'AA'… 해운·조선업계 준법경영 강...",
-    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733741",
-    "published_at": "2026-12-18T17:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.the-biz.co.kr/news/photo/202612/733741_942020_4043.jpg"
-  },
-  {
     "id": "99340bd75921",
     "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부...",
     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276674",
@@ -154,6 +206,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.asiaa.co.kr/news/photo/202612/276674_299720_839.jpg"
+  },
+  {
+    "id": "aa6e2a55632d",
+    "title": "HMM·삼성重, 공정위 CP 평가 나란히 'AA'… 해운·조선업계 준법경영 강...",
+    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733741",
+    "published_at": "2026-12-18T17:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.the-biz.co.kr/news/photo/202612/733741_942020_4043.jpg"
   },
   {
     "id": "a72c896a5263",
@@ -486,7 +551,8 @@
     "link": "https://www.yna.co.kr/view/AKR20261218067600030?input=1195m",
     "published_at": "2026-12-18T11:10:00+09:00",
     "sources": [
-      "Naver"
+      "Naver",
+      "연합뉴스"
     ],
     "keywords": [
       "한화시스템"
@@ -650,71 +716,6 @@
     "image": "https://cdn.newskr.kr/news/thumbnail/202612/109018_98605_1826_v150.jpg"
   },
   {
-    "id": "1e001a612c5c",
-    "title": "KF-21 어디까지 진화하나…전자전기·5세대 스텔스기 개발 추진 [박수찬...",
-    "link": "https://www.segye.com/newsView/20261218503801?OutUrl=naver",
-    "published_at": "2026-12-18T09:23:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.segye.com/content/image/2026/12/18/20261218503797.jpg"
-  },
-  {
-    "id": "cf7133a650ea",
-    "title": "옥동 인프라 공유 품은 남구 무거삼호지구… '문수로 비스타 더파크' 선...",
-    "link": "https://www.apnews.kr/news/articleView.html?idxno=3054262",
-    "published_at": "2026-12-18T09:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.apnews.kr/news/thumbnail/202612/3054262_89035_423_v150.jpg"
-  },
-  {
-    "id": "91231f00331b",
-    "title": "[개장 전 주요 공시] SK이노베이션·롯데칠성음료·HD현대마린솔루션·N...",
-    "link": "https://www.g-enews.com/view.php?ud=202612180822011655923c501012_1",
-    "published_at": "2026-12-18T08:46:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121808223002066923c501012125247190193.jpg"
-  },
-  {
-    "id": "d6e10cedcf0a",
-    "title": "UNIST, 해군·해병대 맞춤형 'AX 국방 연구과제' 성과 공개",
-    "link": "https://www.kpinews.kr/newsView/1065568776369841",
-    "published_at": "2026-12-18T08:31:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://kpinews.kr/data/upi/image/2026/12/18/p1065568776369841_327_thum.jpg"
-  },
-  {
-    "id": "69234a0f9eb1",
-    "title": "오라클 금융지원에 네오클라우드 공사 중단까지…AI 순환금융 '경고등'",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515533",
-    "published_at": "2026-12-18T08:30:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515533_499702_2719_v150.jpg"
-  },
-  {
     "id": "bfdfecc8eb6b",
     "title": "산단공, ‘AX 테크데이’ 개최…내년 엣지 AIDC 2곳·5G 특화망 3곳 이상...",
     "link": "https://www.ekn.kr/web/view.php?key=20261215023383741",
@@ -726,5 +727,31 @@
       "5G 특화망"
     ],
     "image": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261215.89be9a6c339f494ab74da7831cbee97d_R.png"
+  },
+  {
+    "id": "9eb878b05e02",
+    "title": "이음5세대(5G 특화망) 융합서비스 발굴·확산을 통한 산업의 디지털 혁신 촉진 본격 추진",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JYl8tT21Td0w2U19zUHduVTlNY1pZNEFZZ1h5Rkg0c1BlQXdrak5NS3N2T2xzOFNjLWlXMjZoWkNZdmRhdDJEYVBZSjRSNnFjS1hJNWxjZjdwOVhyVno0ODlYTVFSRDQyTmdQYmRVVUlVR0lHRkhrUERWWQ?oc=5",
+    "published_at": "2026-12-18T00:15:36+00:00",
+    "sources": [
+      "서울Pn"
+    ],
+    "keywords": [
+      "5G 특화망"
+    ],
+    "image": ""
+  },
+  {
+    "id": "fd99556b57c7",
+    "title": "산단공, ‘AX 테크데이’ 개최…내년 엣지 AIDC 2곳·5G 특화망 3곳 이상 추가 구축",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lT2plNk11VHRwMHZRVnlDQWZtYkZNR2NHeG44NlJ4bS1FNWNiYkVaSE5aZUtHVWpoYmszM05oTnFxTWF4VHNtTGpLRldDVjNVZy0xdHAtQkt2QVE?oc=5",
+    "published_at": "2026-12-15T08:37:23+00:00",
+    "sources": [
+      "에너지경제신문"
+    ],
+    "keywords": [
+      "5G 특화망"
+    ],
+    "image": ""
   }
 ]
