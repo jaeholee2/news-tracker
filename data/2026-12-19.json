@@ -88,7 +88,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://cdn.coenworks.com/Files/30/News/202612/7842_20261212014044789.jpg"
+    "image": ""
   },
   {
     "id": "776562742e11",
@@ -273,19 +273,6 @@
     "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261218171456008550d0a8833aad1230188205.jpg&nmt=23"
   },
   {
-    "id": "aa6e2a55632d",
-    "title": "HMM·삼성重, 공정위 CP 평가 나란히 'AA'… 해운·조선업계 준법경영 강...",
-    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733741",
-    "published_at": "2026-12-18T17:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.the-biz.co.kr/news/photo/202612/733741_942020_4043.jpg"
-  },
-  {
     "id": "99340bd75921",
     "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부...",
     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276674",
@@ -299,6 +286,19 @@
     "image": "https://cdn.asiaa.co.kr/news/photo/202612/276674_299720_839.jpg"
   },
   {
+    "id": "aa6e2a55632d",
+    "title": "HMM·삼성重, 공정위 CP 평가 나란히 'AA'… 해운·조선업계 준법경영 강...",
+    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733741",
+    "published_at": "2026-12-18T17:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.the-biz.co.kr/news/photo/202612/733741_942020_4043.jpg"
+  },
+  {
     "id": "a72c896a5263",
     "title": "[증권 투데이] 토스증권, 장애인 일자리 창출에 2000만원 기부 外",
     "link": "https://news.dealsitetv.com/articles/180268",
@@ -309,7 +309,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://d2bexvqicvt1jy.cloudfront.net/photos/2026/12/18/0f8defd5eb674fc0b2a0f45e3c9c9a43/thumb.jpg"
+    "image": ""
   },
   {
     "id": "1efcb3d3b267",
@@ -351,19 +351,6 @@
     "image": "https://www.hellot.net/data/photos/20261251/art_17975785159616_a5b85b.jpg"
   },
   {
-    "id": "3183b1673d71",
-    "title": "군에서도 AI가 일한다… UNIST, 해군·해병대 국방 AI 연구성과 공개",
-    "link": "https://view.asiae.co.kr/article/2026121810161770072",
-    "published_at": "2026-12-18T16:20:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cphoto.asiae.co.kr/listimglink/1/2026121816170751839_1797578227.jpg"
-  },
-  {
     "id": "c34e867d5b06",
     "title": "마이크론 이슈, 코스피 '약보합'...삼성생명·DL이앤씨 '선방'",
     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174162",
@@ -375,6 +362,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.choicenews.co.kr/news/thumbnail/202612/174162_133748_2744_v150.jpg"
+  },
+  {
+    "id": "3183b1673d71",
+    "title": "군에서도 AI가 일한다… UNIST, 해군·해병대 국방 AI 연구성과 공개",
+    "link": "https://view.asiae.co.kr/article/2026121810161770072",
+    "published_at": "2026-12-18T16:20:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cphoto.asiae.co.kr/listimglink/1/2026121816170751839_1797578227.jpg"
   },
   {
     "id": "c508a8bc59e1",
@@ -569,7 +569,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/18/5b15486f2db549c9b08327167ee9e7be/thumb.jpg"
+    "image": ""
   },
   {
     "id": "39b112375b84",
