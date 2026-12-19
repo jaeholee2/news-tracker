@@ -88,7 +88,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://cdn.coenworks.com/Files/30/News/202612/7842_20261212014044789.jpg"
   },
   {
     "id": "776562742e11",
@@ -309,7 +309,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://d2bexvqicvt1jy.cloudfront.net/photos/2026/12/18/0f8defd5eb674fc0b2a0f45e3c9c9a43/thumb.jpg"
   },
   {
     "id": "1efcb3d3b267",
@@ -569,7 +569,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/18/5b15486f2db549c9b08327167ee9e7be/thumb.jpg"
   },
   {
     "id": "39b112375b84",
@@ -624,19 +624,6 @@
     "image": "https://www.hellot.net/data/photos/20261251/art_17975605529751_b8d043.jpg"
   },
   {
-    "id": "95b9feac1845",
-    "title": "동원개발, ‘문수로 비스타 더파크’ 잔여세대 선착순 계약 진행",
-    "link": "https://www.sentv.co.kr/article/view/sentv202612180070",
-    "published_at": "2026-12-18T11:10:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/18/sentv20261218000066.jpg"
-  },
-  {
     "id": "cc47fefe11ed",
     "title": "온라인플랫폼 동반성장 첫 시범평가서 땡겨요·네이버 우수 선정",
     "link": "https://www.yna.co.kr/view/AKR20261218067600030?input=1195m",
@@ -649,6 +636,19 @@
       "한화시스템"
     ],
     "image": "https://img1.yna.co.kr/photo/yna/YH/2024/10/31/PYH2024103112300001300_P4.jpg"
+  },
+  {
+    "id": "95b9feac1845",
+    "title": "동원개발, ‘문수로 비스타 더파크’ 잔여세대 선착순 계약 진행",
+    "link": "https://www.sentv.co.kr/article/view/sentv202612180070",
+    "published_at": "2026-12-18T11:10:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/18/sentv20261218000066.jpg"
   },
   {
     "id": "5eb7e192f615",
@@ -701,19 +701,6 @@
       "한화시스템"
     ],
     "image": "https://cphoto.asiae.co.kr/listimglink/1/2026121810361451347_1797557774.jpg"
-  },
-  {
-    "id": "e9c1b1df8f29",
-    "title": "UNIST, 해군·해병대 군 업무에 AI 적용 확대",
-    "link": "https://www.koit.co.kr/news/articleView.html?idxno=210526",
-    "published_at": "2026-12-18T10:24:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.koit.co.kr/news/photo/202612/210526_100448_2357.jpg"
   },
   {
     "id": "a4ffc4bced70",
