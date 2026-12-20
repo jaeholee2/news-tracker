@@ -1,5 +1,96 @@
 [
   {
+    "id": "c2f99bcb863b",
+    "title": "[분석] 10개 그룹 임원 인사에 담긴 2027년 경영 전략",
+    "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211375",
+    "published_at": "2026-12-21T08:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.datasom.co.kr/news/thumbnail/202612/211375_40791_4511_v150.jpg"
+  },
+  {
+    "id": "de360c8d405d",
+    "title": "상장 기대감 식었나…바이낸스 알파 토큰 시장에 매도 폭탄",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516115",
+    "published_at": "2026-12-21T08:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516115_500229_5745_v150.jpg"
+  },
+  {
+    "id": "5dee847a0c81",
+    "title": "초기 투자 기회라더니 손실 눈덩이…바이낸스 IDO 시장 '휘청'",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516113",
+    "published_at": "2026-12-21T07:56:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516113_500227_5256_v150.jpg"
+  },
+  {
+    "id": "c75e6ebfb6c1",
+    "title": "[비바100] 얼음 깨고 북극 연다⋯ 극한 바다 누비는 ‘선박 기술’ 진화",
+    "link": "https://www.viva100.com/article/20261220500018",
+    "published_at": "2026-12-21T06:26:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/20/.cache/512/20261220500008.jpg?v=20261221080646"
+  },
+  {
+    "id": "cde8ce0a82af",
+    "title": "[특별기고] 유럽은 무기만 보지 않는다",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161111069900543",
+    "published_at": "2026-12-21T06:22:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.dnews.co.kr/photo/photo/2026/12/16/202612161111069900543-2-713758.png"
+  },
+  {
+    "id": "9a9a7f7305c6",
+    "title": "착공도 전에 100억 달러 송금…대미 투자 수익성 불투명[글로벌 모닝 브...",
+    "link": "https://www.sedaily.com/article/20128992?ref=naver",
+    "published_at": "2026-12-21T05:51:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/20/rcv.YNA.20261219.PYH2026121902210001300_P1.jpg"
+  },
+  {
+    "id": "d39b792359d2",
+    "title": "은행은 ‘파킹통장’ 보험은 ‘노후’…2026 금융권 머니무브[2026 재테...",
+    "link": "https://magazine.hankyung.com/business/article/202612176225b",
+    "published_at": "2026-12-21T05:01:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img.hankyung.com/photo/202612/AD.46778961.1.jpg"
+  },
+  {
     "id": "e2d72f54a764",
     "title": "“저비용 드론 공격, 싸게 막아라”… K방산 ‘가성비 무기’ 속속 개발",
     "link": "https://www.donga.com/news/Economy/article/all/20261220/135233598/2",
@@ -13,19 +104,6 @@
     "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135235230.1.jpg"
   },
   {
-    "id": "3389a34ca8cd",
-    "title": "중국산 CCTV 밀어내는 글로벌 시장…트루엔, AI 카메라로 해외 공략 박차",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515956",
-    "published_at": "2026-12-21T00:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515956_500096_4414_v150.jpg"
-  },
-  {
     "id": "5759de41364d",
     "title": "반도체 투자 확대에 클린룸 수요도 커진다…신성이엔지, AI 산업 성장의...",
     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515965",
@@ -37,6 +115,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515965_500103_1949_v150.jpg"
+  },
+  {
+    "id": "3389a34ca8cd",
+    "title": "중국산 CCTV 밀어내는 글로벌 시장…트루엔, AI 카메라로 해외 공략 박차",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515956",
+    "published_at": "2026-12-21T00:06:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515956_500096_4414_v150.jpg"
   },
   {
     "id": "7adb09dda9ef",
@@ -153,7 +244,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/20/.cache/512/20261220500541.jpg?v=20261221040557"
+    "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/20/.cache/512/20261220500541.jpg?v=20261221080647"
   },
   {
     "id": "869c350f33d9",
@@ -585,6 +676,19 @@
     "image": "https://cdn.srtimes.kr/news/thumbnail/202612/220824_225927_2947_v150.jpg"
   },
   {
+    "id": "aecd60c20656",
+    "title": "거제소방서, 포 소화약제 활용 합동 화재진압훈련",
+    "link": "http://fpn119.co.kr/261145",
+    "published_at": "2026-12-18T17:52:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.fpn119.co.kr/data/fpn119_co_kr/mainimages/202612/143836_2026121837424482.jpg"
+  },
+  {
     "id": "41cded3d2ad4",
     "title": "[4대 금융 생보대전④] 동양생명·ABL생명 통합 '55조 대형 보험사' 출범...",
     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454855",
@@ -739,84 +843,6 @@
       "한화시스템"
     ],
     "image": "https://cdn.s-journal.co.kr/news/photo/202612/46533_57919_5356.jpg"
-  },
-  {
-    "id": "eca59d1984f1",
-    "title": "[거래소 외국인] 삼성전자 대거 팔고 SK하이닉스 매수…반도체 투톱 희...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515815",
-    "published_at": "2026-12-18T15:58:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515815_499982_5614_v150.jpg"
-  },
-  {
-    "id": "f23526ca7965",
-    "title": "신차 부품 매출 12조에 이익률 0.3%···백철승의 현대모비스 과제는",
-    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425876",
-    "published_at": "2026-12-18T15:48:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.sisajournal-e.com/news/thumbnail/202612/425876_243728_1921_v150.jpg"
-  },
-  {
-    "id": "70b42608b5bc",
-    "title": "샘 우즈 IASB 위원장, 삼성전자·SK·현대차 재무 임원과 회동",
-    "link": "https://www.sedaily.com/article/20128535?ref=naver",
-    "published_at": "2026-12-18T15:38:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://wimg.sedaily.com/news/cms/2026/12/18/news-p.v1.20261218.86a6a981ef834e66b5c8d82746ff9caa_P1.jpg"
-  },
-  {
-    "id": "127c961b9229",
-    "title": "[더벨]방산기업 경인테크, 캐스 이어 엘프시스템 품는다",
-    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161348512200102016",
-    "published_at": "2026-12-18T15:22:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": ""
-  },
-  {
-    "id": "9a42d97b6db3",
-    "title": "삼성중공업, CP AA 선점···공정위 제재 방어막 세워",
-    "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725153",
-    "published_at": "2026-12-18T15:18:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/725153_775540_210_v150.jpg"
-  },
-  {
-    "id": "afaa9604912e",
-    "title": "[2027전망] K방산 키운 유럽, 이젠 경쟁자로···내년 수출 전략 시험대",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505705",
-    "published_at": "2026-12-18T15:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2505705_1354107_5043_v150.jpg"
   },
   {
     "id": "171a4cee9941",
