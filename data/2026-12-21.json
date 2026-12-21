@@ -1,5 +1,668 @@
 [
   {
+    "id": "4b120e397164",
+    "title": "[데이터 뉴스룸] 기계업체 50곳 영업익 30% 넘게 상승…HD건설기계·피에...",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=358183",
+    "published_at": "2026-12-21T20:38:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.greened.kr/news/photo/202612/358183_410822_3649.jpg"
+  },
+  {
+    "id": "5714a52e6129",
+    "title": "[공시] 엑스게이트·아이씨티케이 '거래정지 예고', 틸론·엠비디 '투자...",
+    "link": "https://www.newstnt.com/news/articleView.html?idxno=735283",
+    "published_at": "2026-12-21T20:38:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.newstnt.com/news/photo/202612/735283_741932_364.jpg"
+  },
+  {
+    "id": "d06b3c5522c3",
+    "title": "삼성서울병원, 미세먼지 예보 응급의료 이용 영향 연구 자마 헬스 포럼...",
+    "link": "https://www.medigatenews.com/news/2325729125",
+    "published_at": "2026-12-21T20:06:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.medigatenews.com/file/news/553224"
+  },
+  {
+    "id": "a8577c58beeb",
+    "title": "[주식마감] 비대면 진료 정식 시행 소식에 마크로젠 상한가... 큐리옥스...",
+    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200905",
+    "published_at": "2026-12-21T19:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.ggilbo.com/news/photo/202612/1200905_1054544_221.jpg"
+  },
+  {
+    "id": "55cae691e7ed",
+    "title": "회사채 발행 17조 증발…비우량채 설 자리 잃었다[only 이데일리]",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04001606645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published_at": "2026-12-21T19:37:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS261221100814.1000x.8.jpg"
+  },
+  {
+    "id": "cbf434266e95",
+    "title": "한국공항공사, 해군 '전술항법장비' 2차 사업 수주…75억 규모",
+    "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339901",
+    "published_at": "2026-12-21T19:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339901_684100_554_v150.jpg"
+  },
+  {
+    "id": "cc0685f1c1a5",
+    "title": "한국공항공사, 함정용 TACAN 2차 사업 수주…6식 국산 장비로 교체",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788955",
+    "published_at": "2026-12-21T18:48:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.gukjenews.com/news/photo/202612/3788955_3977167_3255.jpg"
+  },
+  {
+    "id": "54336d44eb8f",
+    "title": "[재계 who's] 코오롱 4세 이규호 시대 개막…'지분 0%' 안고 첨단소재·우...",
+    "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771044",
+    "published_at": "2026-12-21T18:32:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.consumernews.co.kr/news/thumbnail/202612/771044_323039_4619_v150.jpg"
+  },
+  {
+    "id": "174e91222d1f",
+    "title": "보험권 덮친 생성형 AI 바람… 영업 공식 흔든다",
+    "link": "https://www.fnnews.com/news/202612211817201126",
+    "published_at": "2026-12-21T18:18:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612211817196595_e.jpg"
+  },
+  {
+    "id": "2abc274917f5",
+    "title": "차등배당 6년째…밸류업 성공한 교보증권, 소액주주 두배 늘었다",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008844",
+    "published_at": "2026-12-21T18:04:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img.asiatoday.co.kr/file/2026y/12m/21d/2026122101001595600088441.jpg"
+  },
+  {
+    "id": "7a65935149fe",
+    "title": "[2026 증권 결산] 9천피에서 반토막까지…롤러코스터 증시 속 증권가 판...",
+    "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196687",
+    "published_at": "2026-12-21T17:54:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.wikileaks-kr.org/news/thumbnail/202612/196687_216917_4056_v150.jpg"
+  },
+  {
+    "id": "dfbe1b75122f",
+    "title": "2026년이라 쓰고 'AI 시대'라 읽는다 [연말 결산]",
+    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891484",
+    "published_at": "2026-12-21T17:46:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.getnews.co.kr/news/photo/202612/891484_551371_3839.jpg"
+  },
+  {
+    "id": "e85817af2281",
+    "title": "[업앤다운]보험주 상승 우세…롯데손보 0.56%↓ 전환",
+    "link": "https://www.nspna.com/news/?mode=view&newsid=841709",
+    "published_at": "2026-12-21T17:42:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://file.nspna.com/news/2026/12/21/20261221163942_841709_1_big.png"
+  },
+  {
+    "id": "41422bb27e49",
+    "title": "국립금오공대 방산AI 교육 성과 공유…기업 연계 실무인재 양성",
+    "link": "https://www.hidomin.com/news/articleView.html?idxno=734842",
+    "published_at": "2026-12-21T17:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.hidomin.com/news/photo/202612/734842_438766_3950.jpg"
+  },
+  {
+    "id": "9ced2d6883e3",
+    "title": "방산 빅4부터 강소기업까지…한국경제TV 해외 방산전 설명회 성료",
+    "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210167&t=NN",
+    "published_at": "2026-12-21T17:38:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": ""
+  },
+  {
+    "id": "d4ad34eb4af6",
+    "title": "미세먼지 예보의 효과…연간 응급의료비 1000억원 절감 추산",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=424723",
+    "published_at": "2026-12-21T17:18:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.medipana.com/news/photo/202612/424723_333321_170.jpg"
+  },
+  {
+    "id": "0bc8ccb32760",
+    "title": "[생생경제] 주식 거래까지 넘보는 가상자산 거래소…증권사 경쟁 구도 ...",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=220886",
+    "published_at": "2026-12-21T17:12:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.srtimes.kr/news/thumbnail/202612/220886_225969_5125_v150.jpg"
+  },
+  {
+    "id": "99f536e81108",
+    "title": "방사청, ‘개인전장가시화체계’ 양산 착수…2028년 군 전력화 추진",
+    "link": "https://www.news2day.co.kr/article/20261221500294",
+    "published_at": "2026-12-21T17:08:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/21/.cache/512/20261221500292.png"
+  },
+  {
+    "id": "fe990473b4d6",
+    "title": "[격변 2026] 이재용·정기선에 모인 지분…달라진 재계 승계 지형도",
+    "link": "https://www.dailian.co.kr/news/view/1729956/?sc=Naver",
+    "published_at": "2026-12-21T17:01:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdnimage.dailian.co.kr/news/202612/news_1797834367682_1729956_m_1.jpg"
+  },
+  {
+    "id": "8baa2c819113",
+    "title": "[코스피 지수선물 옵션] 삼성전자·SK하이닉스 선물 거래 집중…자동차...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516410",
+    "published_at": "2026-12-21T16:42:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516410_500508_3944_v150.jpg"
+  },
+  {
+    "id": "1a1c38761c44",
+    "title": "적 위치 실시간 공유…개인전장가시화체계 양산 착수",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261222/1/ATCE_CTGR_0010020000/view.do",
+    "published_at": "2026-12-21T16:42:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": ""
+  },
+  {
+    "id": "f07206728d43",
+    "title": "방사청, 개인전장 가시화 체계 양산 착수…팀원과 적 위치 실시간 공유",
+    "link": "https://www.sedaily.com/article/20129335?ref=naver",
+    "published_at": "2026-12-21T16:41:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/21/news-p.v1.20261221.052b0ee4b8064d9d920f416728f113a6_P1.png"
+  },
+  {
+    "id": "a5304e1c725d",
+    "title": "달러지수 21개월 만에 최고…연준 긴축·AI 신용불안이 배경",
+    "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38999",
+    "published_at": "2026-12-21T16:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.junggi.co.kr/news/photo/202612/38999_46199_729.jpg"
+  },
+  {
+    "id": "3a9d5be441dc",
+    "title": "국립금오공대, 방산AI 인재양성 부트캠프 ‘D-AI PBL 성과교류회’ 개최",
+    "link": "http://www.breaknews.com/1262337",
+    "published_at": "2026-12-21T16:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/2026122139058307.jpg"
+  },
+  {
+    "id": "81b26a791c89",
+    "title": "토큰화 미국채, 글로벌 금융시장 진입…아이티센·라온시큐어 '시선 집...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516401",
+    "published_at": "2026-12-21T16:26:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516401_500497_2449_v150.jpg"
+  },
+  {
+    "id": "1903ec7ba8c3",
+    "title": "코스피, 기관 1조3000억원 매수세에 2.72% 급등...5290선 마감",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516369",
+    "published_at": "2026-12-21T16:22:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516369_500484_716_v150.jpg"
+  },
+  {
+    "id": "a5b840b3f887",
+    "title": "美 훈풍, 코스피 '급등'...삼성생명·LG전자도 '껑충'",
+    "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174215",
+    "published_at": "2026-12-21T16:18:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.choicenews.co.kr/news/thumbnail/202612/174215_133800_1649_v150.jpg"
+  },
+  {
+    "id": "830b6786e62f",
+    "title": "국방 R&D 생태계 속 사관학교의 역할 고민",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261222/2/ATCE_CTGR_0010030000/view.do",
+    "published_at": "2026-12-21T16:14:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": ""
+  },
+  {
+    "id": "d9d1344a72e3",
+    "title": "방사청, 개인 전장 가시화 체계 양산 추진",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=67131",
+    "published_at": "2026-12-21T16:06:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.thelec.kr/news/photo/202612/67131_52837_1052.png"
+  },
+  {
+    "id": "ce52e3dfa4ec",
+    "title": "[거래소 외국인] 현대차 집중 매수…삼성전자·SK하이닉스는 대량 매도",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516376",
+    "published_at": "2026-12-21T16:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516376_500477_5951_v150.jpg"
+  },
+  {
+    "id": "256e50e29dc1",
+    "title": "'삼성월렛 머니'로 글로벌 진출 … 분기 순익 사상 첫 1조 돌파",
+    "link": "https://www.mk.co.kr/article/12239334",
+    "published_at": "2026-12-21T16:01:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://pimg.mk.co.kr/news/cms/202612/22/20261222_01110205000004_L00.jpg"
+  },
+  {
+    "id": "60c6858e9034",
+    "title": "한국공항공사, 해군 함정용 국산 TACAN 교체사업 2차 수주",
+    "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47358",
+    "published_at": "2026-12-21T15:54:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "http://www.financialreview.co.kr/news/thumbnail/202612/47358_72079_5127_v150.jpg"
+  },
+  {
+    "id": "6f2b39fecc04",
+    "title": "예전 명성 회복 안간힘… 우투證, 리테일 조직 부활·외부 인재 수혈",
+    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003847",
+    "published_at": "2026-12-21T15:54:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.it.chosun.com/news/photo/202612/3000000003847_504408_2710.png"
+  },
+  {
+    "id": "e1ce5e83fa5c",
+    "title": "코스피 5290선 탈환…현대차 15% 폭등·기관 1.3조 매수",
+    "link": "http://www.newskr.kr/news/articleView.html?idxno=109101",
+    "published_at": "2026-12-21T15:46:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.newskr.kr/news/thumbnail/202612/109101_98684_4122_v150.jpg"
+  },
+  {
+    "id": "f5504ce024f6",
+    "title": "반도체·자동차 동반 강세...코스피 2.72% 상승 [마감시황]",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2033640",
+    "published_at": "2026-12-21T15:42:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.m-i.kr/news/photo/202612/2033640_2034954_351.jpg"
+  },
+  {
+    "id": "d8cf3f56c4f4",
+    "title": "금오공대 방산AI 성과교류회, 무인지상차량 개발한 '타탐추'팀 대상",
+    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095033",
+    "published_at": "2026-12-21T15:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.kyongbuk.co.kr/news/photo/202612/4095033_836173_1419.jpg"
+  },
+  {
+    "id": "fc1514f71a02",
+    "title": "이찬진, 반복 해킹에 '제재' 정조준… \"두 번·세 번 뚫리면 책임 묻는다...",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=220969",
+    "published_at": "2026-12-21T15:28:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.srtimes.kr/news/thumbnail/202612/220969_226049_2640_v150.jpg"
+  },
+  {
+    "id": "0d6ea9b977ab",
+    "title": "반도체 장비까지 밸류업 꼬리표 붙었다…저PBR 장세 넘어 수급 블랙홀로",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516343",
+    "published_at": "2026-12-21T15:20:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516343_500445_173_v150.jpg"
+  },
+  {
+    "id": "6d6cf9fd8d28",
+    "title": "전남광주 시민이 선택한 올해 최고 시정 성과는?…순천은 '의대 유치'",
+    "link": "https://www.pressian.com/pages/articles/2026122115060850067?utm_source=naver&utm_medium=search",
+    "published_at": "2026-12-21T15:16:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pressian.com/_resources/10/2026/12/21/2026082815281692560_x.jpg"
+  },
+  {
+    "id": "9249ebd07bef",
+    "title": "[중화학 ON] LIG D&A, 감사조직 감사위원회 직속으로 개편 外",
+    "link": "https://dealsite.co.kr/articles/175045",
+    "published_at": "2026-12-21T15:12:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/21/2f406601d75b42c1a1873c8ffb595fbe/thumb.jpg"
+  },
+  {
+    "id": "008a1fa51d37",
+    "title": "[특징주] 외국인 '우리로·한온시스템', 기관 '한국전력·아이씨티케이...",
+    "link": "https://www.newstnt.com/news/articleView.html?idxno=735168",
+    "published_at": "2026-12-21T14:56:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.newstnt.com/news/photo/202612/735168_741802_5325.jpg"
+  },
+  {
+    "id": "ae0a52168ae8",
+    "title": "[오피셜]울산 웨일즈가 만든 '기회의 사다리'…박성웅 KT행, 우승만큼 값...",
+    "link": "https://mhnse.com/news/articleView.html?idxno=1744124",
+    "published_at": "2026-12-21T14:48:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": ""
+  },
+  {
+    "id": "521fb445c37c",
+    "title": "보험사 9곳, 흑자에도 세금 돌려받았다…삼성생명은 2년 연속 환급, 왜?",
+    "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603159",
+    "published_at": "2026-12-21T14:44:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.autodaily.co.kr/news/photo/202612/603159_205884_1354.png"
+  },
+  {
+    "id": "d2b7abe0a5c6",
+    "title": "'삼성전자, 딱 7일 남았다'…개미들이 달력 확인하는 이유 [분석+]",
+    "link": "https://www.hankyung.com/article/2026122127806",
+    "published_at": "2026-12-21T14:31:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img.hankyung.com/photo/202612/01.46788190.1.jpg"
+  },
+  {
+    "id": "a65135876ffa",
+    "title": "[기획]전자주총에 시스템 장애·확전 우려…재계, 경영 안정성 흔들",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2033531",
+    "published_at": "2026-12-21T14:24:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.m-i.kr/news/photo/202612/2033531_2034845_4951.jpg"
+  },
+  {
+    "id": "faaead1746bb",
+    "title": "미세먼지 예보, 응급 상황 발생↓…응급의료 비용 연간 1000억원 줄여",
+    "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60503",
+    "published_at": "2026-12-21T14:18:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.koreahealthlog.com/news/thumbnail/202612/60503_58207_1535_v150.jpg"
+  },
+  {
+    "id": "d191fc260cb5",
+    "title": "통합 부채증명서 발급 개시…보험사 19곳 참여",
+    "link": "http://www.fins.co.kr/news/articleView.html?idxno=111050",
+    "published_at": "2026-12-21T14:08:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.fins.co.kr/news/thumbnail/202612/111050_27462_629_v150.jpg"
+  },
+  {
+    "id": "9d99f33cfc38",
+    "title": "미세먼지 예보, 매년 응급 의료비 1000억 줄인다",
+    "link": "https://www.dongascience.com/news/view/81498",
+    "published_at": "2026-12-21T13:47:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.dongascience.com/Photo/2026/12/17978197240959.jpg"
+  },
+  {
+    "id": "8a6b91aa675c",
+    "title": "방사청, 개인전장가시화체계 양산 본격 착수…2028년 전력화",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1324890&inflow=N",
+    "published_at": "2026-12-21T13:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://image.newstomato.com/newsimg/2026/12/21/1324890/attach.jpg?v=202612211338"
+  },
+  {
+    "id": "32686392e782",
+    "title": "'1984년생' 이규호 코오롱 회장 시대 개막…창립 70주년 앞둔 '4세' 승부...",
+    "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308419",
+    "published_at": "2026-12-21T13:24:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308419_312444_1647.jpg"
+  },
+  {
+    "id": "928564ac70b5",
+    "title": "우진플라임, 일본 국제 플라스틱 전시회 참가 성료…발포성형 기술 선보...",
+    "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126157",
+    "published_at": "2026-12-21T13:18:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.news.bbsi.co.kr/news/thumbnail/202612/4126157_796155_1612_v150.jpg"
+  },
+  {
     "id": "6c6fef82851e",
     "title": "LIG D&A, 수중서 우주까지… 해양 통합감시체계 개발 나선다",
     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46589",
@@ -118,810 +781,17 @@
     "image": "https://idsn.co.kr/news/data/20261221/p1065579957845379_110_thum.jpg"
   },
   {
-    "id": "05bb24e6bdd2",
-    "title": "현대차그룹 IT 투자 기대…현대오토에버 급등에 관련주 '질풍노도'",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516246",
-    "published_at": "2026-12-21T11:16:00+09:00",
+    "id": "75ca438bea67",
+    "title": "한국군 \"디지털 보병전투 시대 연다\"…스마트폰 기반 개인전장 가시화 체계 양산 돌입",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxbEVicXFOS0UxVTZEMklwaFVjWXludmtlVl9TQnlXczB5Q0lVY29VWUk1LWxmRWxmMU1kWDFzeTNuWlhFUWhlRGpuckh4d25fcjdsaGNidFhsaVZQMHdDTA?oc=5",
+    "published_at": "2026-12-21T03:56:00+00:00",
     "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516246_500351_1451_v150.jpg"
-  },
-  {
-    "id": "6db62714c1ba",
-    "title": "위존, 협력사 ‘작업위험성평가 인공지능(AI) 검토’ PoC 완료",
-    "link": "https://www.mk.co.kr/article/12239058",
-    "published_at": "2026-12-21T11:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.79cb11102f2a4181885a5ed6dd15bbdf_R.jpg"
-  },
-  {
-    "id": "f5092d09470e",
-    "title": "미세먼지 예보만으로 응급의료 이용 2% 감소",
-    "link": "http://www.bokuennews.com/news/article.html?no=289001",
-    "published_at": "2026-12-21T11:04:00+09:00",
-    "sources": [
-      "Naver"
+      "시큐리티팩트"
     ],
     "keywords": [
       "한화시스템"
     ],
     "image": ""
-  },
-  {
-    "id": "db13c0d11324",
-    "title": "[2027년 K방산 예산②] 국방반도체 12개 과제 개발 끝날 때 인증센터 착...",
-    "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69933",
-    "published_at": "2026-12-21T11:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.newsroad.co.kr/news/thumbnail/202612/69933_95107_3227_v150.jpg"
-  },
-  {
-    "id": "d09a6360d0c0",
-    "title": "방사청, 개인전장가시화체계 양산 착수…2028년 전력화",
-    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097400",
-    "published_at": "2026-12-21T10:56:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5097400_2094419_140.jpg"
-  },
-  {
-    "id": "dff5550f85f4",
-    "title": "[경제발언대] '마스가'의 성패, 기자재 中企에 달렸다",
-    "link": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200079",
-    "published_at": "2026-12-21T10:52:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.kbiznews.co.kr/news/photo/202612/200079_80150_5035.jpg"
-  },
-  {
-    "id": "054516f8b59d",
-    "title": "국립금오공대, 방산AI 인재양성 부트캠프 'D-AI PBL 성과교류회' 개최",
-    "link": "https://news.unn.net/news/articleView.html?idxno=602942",
-    "published_at": "2026-12-21T10:44:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.news.unn.net/news/thumbnail/202612/602942_431967_3920_v150.jpg"
-  },
-  {
-    "id": "b4438c51b24d",
-    "title": "기업 대신 정부가 뛰고, 이익은 주민과 공유",
-    "link": "http://www.mdilbo.com/detail/EHdc4G/761571",
-    "published_at": "2026-12-21T10:40:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.mdilbo.com/lib/thumb.html?type=file&src=202612/21/20261221103501530582.jpg&w=1200&h=630&webp=0"
-  },
-  {
-    "id": "a07c3170e776",
-    "title": "적·아군 위치와 정보 실시간 공유할 개인전장가시화체계 양산 착수… ...",
-    "link": "https://www.segye.com/newsView/20261221505246?OutUrl=naver",
-    "published_at": "2026-12-21T10:25:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.segye.com/content/image/2026/12/21/20261221505245.png"
-  },
-  {
-    "id": "7b67e9400fed",
-    "title": "'스마트폰으로 적 위치 공유'…방사청, 개인전장가시화체계 양산 착수회...",
-    "link": "https://www.newsis.com/view/NISX20261221_0003917164",
-    "published_at": "2026-12-21T10:24:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img1.newsis.com/2026/12/21/NISI20261221_0002325348_web.jpg"
-  },
-  {
-    "id": "89f69a3a4643",
-    "title": "범용 AI 한계 넘는다… 부산 거점 ‘조선 AI’ 공동 개발",
-    "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261221.99099006730",
-    "published_at": "2026-12-21T10:22:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://db.kookje.co.kr/news2000/photo/2026/1221/L20261221.99099006730i1.jpg?38"
-  },
-  {
-    "id": "570c98cbfe79",
-    "title": "방사청, 475억 규모 개인전장가시화체계 본격 양산 착수",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008538",
-    "published_at": "2026-12-21T10:18:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.asiatoday.co.kr/file/2026y/12m/21d/2026122101001531200085381.jpg"
-  },
-  {
-    "id": "51ff5b9e9047",
-    "title": "개인전장가시화체계 양산 착수… 조준경으로 찾은 적 위치, 팀원 지도에...",
-    "link": "https://www.newspim.com/news/view/20261221000307",
-    "published_at": "2026-12-21T10:17:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.newspim.com/news/2026/12/21/2612211012486450_t1.jpg"
-  },
-  {
-    "id": "138f2618d03e",
-    "title": "\"지금은 투수의 시대\" 다저스 단장도 인정한 '극한의 투고타저'…높아진...",
-    "link": "https://www.sportschosun.com/baseball/2026-12-21/202612210100119640009142",
-    "published_at": "2026-12-21T10:15:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.sportschosun.com/article/html/2026/12/21/2026122101001196400091423_w.jpg"
-  },
-  {
-    "id": "6a5035def014",
-    "title": "한국모니터링시스템, 용접 공정 제어하는 ‘피지컬 AI’ 개발",
-    "link": "https://www.etoday.co.kr/news/view/2663322",
-    "published_at": "2026-12-21T10:10:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.etoday.co.kr/pto_db/2026/12/20261221100641_2436553_768_338.png"
-  },
-  {
-    "id": "a6a20df33f1f",
-    "title": "금오공대, 방산AI 인재양성 부트캠프 성과교류회 개최",
-    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437422",
-    "published_at": "2026-12-21T10:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1437422_1614785_578_v150.jpg"
-  },
-  {
-    "id": "0645909850a3",
-    "title": "2026 지속가능발전목표경영지수(SDGBI) 발표 [더 나은 경제, SDGs]",
-    "link": "https://www.segye.com/newsView/20261221504651?OutUrl=naver",
-    "published_at": "2026-12-21T10:03:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.segye.com/content/image/2026/12/21/20261221505762.jpg"
-  },
-  {
-    "id": "f9ccbc9773a4",
-    "title": "연말에 안 사도 배당 받는다···코스피 상장사 38곳, 배당기준일 이듬...",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646290",
-    "published_at": "2026-12-21T10:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.seoulfn.com/news/photo/202612/646290_451767_5917.jpg"
-  },
-  {
-    "id": "ec5bfc3ec2c3",
-    "title": "국립금오공대, '2026 D-AI PBL 성과교류회' 개최… 방산AI 실무인재 역량...",
-    "link": "https://www.etnews.com/20261221000094",
-    "published_at": "2026-12-21T09:55:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.etnews.com/news/article/2026/12/21/news-p.v1.20261221.92b014f889f745f590fa13960459b4d6_P1.jpg"
-  },
-  {
-    "id": "0d88571e0a85",
-    "title": "데이터 폭증에 광통신이 뜬다…통신장비株 매수 불붙었다",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516194",
-    "published_at": "2026-12-21T09:52:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516194_500299_513_v150.jpg"
-  },
-  {
-    "id": "914cd2200e20",
-    "title": "[금융家] 비트코인 ④ㅣ 평가손실 4천억달러 넘어…AI 양자 공격·개인키...",
-    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637966",
-    "published_at": "2026-12-21T09:52:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.cbci.co.kr/news/thumbnail/202612/637966_438697_1222_v150.jpg"
-  },
-  {
-    "id": "502dbb27e246",
-    "title": "[차지혁 캡틴, 대한민국의 운명을 다시 설계하다] 국가 혁신 회로도 (13...",
-    "link": "https://www.econotelling.com/news/articleView.html?idxno=21963",
-    "published_at": "2026-12-21T09:50:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.econotelling.com/news/thumbnail/202612/21963_25152_1629_v150.jpg"
-  },
-  {
-    "id": "298b1c3d7cd9",
-    "title": "조준경 속 적 위치, 팀원 지도에 바로…‘개인전장가시화체계’ 양산",
-    "link": "https://biz.heraldcorp.com/article/10975556?ref=naver",
-    "published_at": "2026-12-21T09:37:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.2856d862849f43be9d251787cf512a14_P1.png"
-  },
-  {
-    "id": "d3bef67addf2",
-    "title": "방사청, 개인전장 가시화 체계 양산 착수회의 개최",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743880&ref=A",
-    "published_at": "2026-12-21T09:34:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "http://news.kbs.co.kr/data/news/2026/12/21/20261221_vtoTYh.jpg"
-  },
-  {
-    "id": "0b297bcb769c",
-    "title": "농심 라이필, '173달톤 콜라겐'으로 6조원 中 이너뷰티 시장 정조준",
-    "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69924",
-    "published_at": "2026-12-21T09:32:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.newsroad.co.kr/news/thumbnail/202612/69924_95096_3031_v150.jpg"
-  },
-  {
-    "id": "6594a4656840",
-    "title": "\"또 왔네, 또\" … 그냥 넘겼던 미세먼지 재난문자, 매년 1000억 아꼈다",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150065.html",
-    "published_at": "2026-12-21T09:28:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://image.newdaily.co.kr/site/data/img/2026/12/21/2026122150065_0.jpg?u=20261221092750"
-  },
-  {
-    "id": "204e8df41efa",
-    "title": "전장 상황 공유...개인전장 가시화 체계 양산 착수",
-    "link": "https://www.ytn.co.kr/_ln/0101_202612210928094516",
-    "published_at": "2026-12-21T09:28:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.ytn.co.kr/img/comm/ytn_sns_default.jpg"
-  },
-  {
-    "id": "884f38fc7688",
-    "title": "태양광 망했다? 삼성⸱SK⸱엘지 국내 공장이 먼저 망하게 생겼다",
-    "link": "https://www.pressian.com/pages/articles/2026122109231792156?utm_source=naver&utm_medium=search",
-    "published_at": "2026-12-21T09:23:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pressian.com/_resources/10/2026/12/21/2026122109223077460_x.jpg"
-  },
-  {
-    "id": "46a4261b3296",
-    "title": "\"미세먼지 예보만으로 응급의료 이용 줄였다\"",
-    "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99648",
-    "published_at": "2026-12-21T09:16:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.kmedinfo.co.kr/news/thumbnail/202612/99648_63850_1549_v150.jpg"
-  },
-  {
-    "id": "cd93df523ad5",
-    "title": "몸 안 내밀고 표적 타격, 전장서 장병의 눈이 곧 팀의 화력망 된다",
-    "link": "https://www.fnnews.com/news/202612210824326575",
-    "published_at": "2026-12-21T09:14:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612210905243061_e.png"
-  },
-  {
-    "id": "a63225eeb2f1",
-    "title": "[CEO VS CEO] 지배력 확보한 김동관 VS 몸집 키우는 김동선…끝나지 않은...",
-    "link": "http://www.srtimes.kr/news/articleView.html?idxno=220779",
-    "published_at": "2026-12-21T09:10:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.srtimes.kr/news/thumbnail/202612/220779_225886_5817_v150.jpg"
-  },
-  {
-    "id": "939f94bee17a",
-    "title": "구미시, 시민이 뽑은 2026년 10대 뉴스 발표···라면축제·기업투자 주...",
-    "link": "http://www.newsprime.co.kr/news/article.html?no=759967",
-    "published_at": "2026-12-21T09:02:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.newsprime.co.kr/data/photos/cdn/20261251/art_759967_1797761787.jpg"
-  },
-  {
-    "id": "0ff3f828b7ce",
-    "title": "토큰증권, 조각투자 넘어 기업금융으로 영역 확장중",
-    "link": "http://www.datanews.co.kr/news/article.html?no=148243",
-    "published_at": "2026-12-21T08:48:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.datanews.co.kr/data/photos/cdn/20261251/art_1797492685.png"
-  },
-  {
-    "id": "ea3340128024",
-    "title": "한국에 맡긴 호위함은 '뚝딱' 수리 완료 인도 [여의도 Pick!]",
-    "link": "https://news.mtn.co.kr/article/2026122108411842878",
-    "published_at": "2026-12-21T08:42:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://assets.mtn.co.kr/mtn/2026/12/14PzzzEkv8TZp44j/image/20261221_083855//123b7-5e6b3-53106-8e5851.jpg"
-  },
-  {
-    "id": "7efcd33fc68a",
-    "title": "팀원과 적 위치 실시간 공유…개인전장 가시화 체계 양산 착수",
-    "link": "https://www.yna.co.kr/view/AKR20261221019800504?input=1195m",
-    "published_at": "2026-12-21T08:35:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221019800504_01_i_P4.jpg"
-  },
-  {
-    "id": "e5e8cf035c23",
-    "title": "[박정식의 국내 주식시황] 외국인 11일째 팔아도 코스피 버텼다…5200선...",
-    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307469",
-    "published_at": "2026-12-21T08:10:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.newsquest.co.kr/news/photo/202612/307469_208934_3523.png"
-  },
-  {
-    "id": "de360c8d405d",
-    "title": "상장 기대감 식었나…바이낸스 알파 토큰 시장에 매도 폭탄",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516115",
-    "published_at": "2026-12-21T08:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516115_500229_5745_v150.jpg"
-  },
-  {
-    "id": "c2f99bcb863b",
-    "title": "[분석] 10개 그룹 임원 인사에 담긴 2027년 경영 전략",
-    "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211375",
-    "published_at": "2026-12-21T08:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.datasom.co.kr/news/thumbnail/202612/211375_40791_4511_v150.jpg"
-  },
-  {
-    "id": "5dee847a0c81",
-    "title": "초기 투자 기회라더니 손실 눈덩이…바이낸스 IDO 시장 '휘청'",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516113",
-    "published_at": "2026-12-21T07:56:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516113_500227_5256_v150.jpg"
-  },
-  {
-    "id": "c75e6ebfb6c1",
-    "title": "[비바100] 얼음 깨고 북극 연다⋯ 극한 바다 누비는 ‘선박 기술’ 진화",
-    "link": "https://www.viva100.com/article/20261220500018",
-    "published_at": "2026-12-21T06:26:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/20/.cache/512/20261220500008.jpg?v=20261221131544"
-  },
-  {
-    "id": "cde8ce0a82af",
-    "title": "[특별기고] 유럽은 무기만 보지 않는다",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161111069900543",
-    "published_at": "2026-12-21T06:22:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://image.dnews.co.kr/photo/photo/2026/12/16/202612161111069900543-2-713758.png"
-  },
-  {
-    "id": "9a9a7f7305c6",
-    "title": "착공도 전에 100억 달러 송금…대미 투자 수익성 불투명[글로벌 모닝 브...",
-    "link": "https://www.sedaily.com/article/20128992?ref=naver",
-    "published_at": "2026-12-21T05:51:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://wimg.sedaily.com/news/cms/2026/12/20/rcv.YNA.20261219.PYH2026121902210001300_P1.jpg"
-  },
-  {
-    "id": "d39b792359d2",
-    "title": "은행은 ‘파킹통장’ 보험은 ‘노후’…2026 금융권 머니무브[2026 재테...",
-    "link": "https://magazine.hankyung.com/business/article/202612176225b",
-    "published_at": "2026-12-21T05:01:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.hankyung.com/photo/202612/AD.46778961.1.jpg"
-  },
-  {
-    "id": "e2d72f54a764",
-    "title": "“저비용 드론 공격, 싸게 막아라”… K방산 ‘가성비 무기’ 속속 개발",
-    "link": "https://www.donga.com/news/Economy/article/all/20261220/135233598/2",
-    "published_at": "2026-12-21T00:31:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135235230.1.jpg"
-  },
-  {
-    "id": "5759de41364d",
-    "title": "반도체 투자 확대에 클린룸 수요도 커진다…신성이엔지, AI 산업 성장의...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515965",
-    "published_at": "2026-12-21T00:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515965_500103_1949_v150.jpg"
-  },
-  {
-    "id": "3389a34ca8cd",
-    "title": "중국산 CCTV 밀어내는 글로벌 시장…트루엔, AI 카메라로 해외 공략 박차",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515956",
-    "published_at": "2026-12-21T00:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515956_500096_4414_v150.jpg"
-  },
-  {
-    "id": "7adb09dda9ef",
-    "title": "선박·해양플랜트에 데이터센터까지…티엠씨의 성장 무대 넓어진다",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515966",
-    "published_at": "2026-12-21T00:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515966_500104_2526_v150.jpg"
-  },
-  {
-    "id": "25608d72e15a",
-    "title": "방산용 앰플전지부터 ESS까지…에스엠벡셀, 사업 다각화 주목",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516008",
-    "published_at": "2026-12-21T00:06:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516008_500136_3154_v150.jpg"
-  },
-  {
-    "id": "722e25d3c660",
-    "title": "NH투자증권, IB 경쟁력 앞세워 은행계 첫 IMA 진출 [대형 증권사 탄생 1...",
-    "link": "https://www.fntimes.com/html/view.php?ud=20261218222437200dd55077bc2_18",
-    "published_at": "2026-12-21T00:02:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cfnimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261218223549031720dd55077bc212411124359.jpg&nmt=18"
-  },
-  {
-    "id": "ca3d2e9ce94f",
-    "title": "소비자보호 평가, 보험사 12곳 '보통' 이상… 은행·증권과 대조",
-    "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94458",
-    "published_at": "2026-12-21T00:02:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.insnews.co.kr/news/photo/202612/94458_59896_010.jpg"
-  },
-  {
-    "id": "9f5732e90e52",
-    "title": "포·포탑 구동장치 국산화 앞장…엠앤씨솔루션의 경쟁력",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516006",
-    "published_at": "2026-12-21T00:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516006_500134_248_v150.jpg"
-  },
-  {
-    "id": "e0d1fc4af1f5",
-    "title": "경상국립대 소규모 사업장 안전 건의 정리",
-    "link": "http://www.gndomin.com/news/articleView.html?idxno=501691",
-    "published_at": "2026-12-20T17:56:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "http://www.gndomin.com/news/thumbnail/202612/501691_489475_0521_v150.jpg"
-  },
-  {
-    "id": "97a950259a3c",
-    "title": "구미시, '건강한 일터' 5개 사업장 인증…근로자 건강 지킨다",
-    "link": "https://www.hidomin.com/news/articleView.html?idxno=734650",
-    "published_at": "2026-12-20T17:26:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.hidomin.com/news/photo/202612/734650_438552_2522.jpg"
-  },
-  {
-    "id": "2a591b6fe02e",
-    "title": "2027년 매경 명예기자가 독자 여러분을 찾아갑니다",
-    "link": "https://www.mk.co.kr/article/12238682",
-    "published_at": "2026-12-20T17:20:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01160102000001_L00.jpg"
-  },
-  {
-    "id": "f0d326bfdf72",
-    "title": "로켓 만들어도 쏠 곳이 없다…‘발사장 대란’에 해외로 눈 돌리는 국내...",
-    "link": "https://www.viva100.com/article/20261220500552",
-    "published_at": "2026-12-20T17:04:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/20/.cache/512/20261220500541.jpg?v=20261221131547"
-  },
-  {
-    "id": "869c350f33d9",
-    "title": "유럽 '자국산 우선' 장벽, 에스토니아로 넘는다…K-방산 우회로 열렸다...",
-    "link": "https://news.mtn.co.kr/article/2026122010375594832",
-    "published_at": "2026-12-20T16:44:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://files.mtn.co.kr/article-asset/2026/12/20/27f73dd0-1d52-4f2f-a55c-c2678571e03b.jpg"
-  },
-  {
-    "id": "8a867dcefe45",
-    "title": "전장도 ‘가성비’ 시대…K방산, 저가 드론 잡는 ‘저비용 요격무기’ ...",
-    "link": "https://www.donga.com/news/Economy/article/all/20261220/135232531/1",
-    "published_at": "2026-12-20T16:38:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/134847609.1.jpg"
-  },
-  {
-    "id": "7637d5587fbd",
-    "title": "아르토에이아이 \"음성 대화로 항공기 정비...모델 학습 5개월 단축\"",
-    "link": "https://zdnet.co.kr/view/?no=20261220163421",
-    "published_at": "2026-12-20T16:35:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://image.zdnet.co.kr/2026/12/20/469174c2f375ed3d0309db9d3ac355d1.png"
-  },
-  {
-    "id": "bdefb7b7046a",
-    "title": "구미시, 시민 1707명이 뽑은 올해 10대 뉴스서 구미라면축제 1위",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2033193",
-    "published_at": "2026-12-20T16:22:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.m-i.kr/news/photo/202612/2033193_2034461_386.jpg"
-  },
-  {
-    "id": "40d98bcda43e",
-    "title": "휴림로봇, 급등 다음 날 4.81% 하락…애프터마켓서 소폭 회복",
-    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637895",
-    "published_at": "2026-12-20T16:20:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.cbci.co.kr/news/thumbnail/202612/637895_438618_755_v150.jpg"
-  },
-  {
-    "id": "7391c205f827",
-    "title": "[대전방산혁신클러스터 국방·드론산업 혁신성장의 중심] 국방·드론산...",
-    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200655",
-    "published_at": "2026-12-20T15:42:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.ggilbo.com/news/photo/202612/1200655_1054267_3658.jpg"
-  },
-  {
-    "id": "35aa72de31a4",
-    "title": "데이즈 개발자 딘 홀, 자체 스토어에 신작 '토르피디아' 출시",
-    "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1786034",
-    "published_at": "2026-12-20T14:41:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.gamemeca.com/gmdata/0001/786/034/gm527270_2026-12-20143149.webp"
   },
   {
     "id": "171a4cee9941",
