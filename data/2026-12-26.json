@@ -1,5 +1,18 @@
 [
   {
+    "id": "74c5981796cb",
+    "title": "미래에셋·삼성·NH·한국투자증권 등 고객 주총 정보 제공 의무화 추진",
+    "link": "https://sateconomy.co.kr/news/view/1065621593390961",
+    "published_at": "2026-12-26T23:14:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://sateconomy.co.kr/news/data/20261226/p1065621593390961_885_thum.jpg?12"
+  },
+  {
     "id": "a721aa5e4c0b",
     "title": "챗GPT까지 동원한 북한 해커들… 돈보다 더 섬뜩한 것이 털렸다",
     "link": "https://www.wikitree.co.kr/articles/1186586",
@@ -105,7 +118,7 @@
   },
   {
     "id": "0ef3a84d471d",
-    "title": "[그 영화 어때] 천만영화 물건너갔다... ‘둠스데이’ 어쩌다 이런 일이...",
+    "title": "천만영화 물건너갔다... ‘둠스데이’ 어쩌다 이런 일이, 22문22답",
     "link": "https://www.chosun.com/culture-life/culture_general/2026/12/26/FV6MTMJNONCMNCTCIM7B3AWL2E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "published_at": "2026-12-26T08:01:00+09:00",
     "sources": [
@@ -429,19 +442,6 @@
     "image": ""
   },
   {
-    "id": "d904bcfcf429",
-    "title": "스타크넷 19.71% 폭등…롤업 코인 강세에 국내 블록체인주 요동치나",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517901",
-    "published_at": "2026-12-25T08:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517901_501880_5756_v150.jpg"
-  },
-  {
     "id": "09b24ce7172d",
     "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315922",
@@ -453,6 +453,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.fetv.co.kr/news/photo/202612/315922_315653_2339.png"
+  },
+  {
+    "id": "d904bcfcf429",
+    "title": "스타크넷 19.71% 폭등…롤업 코인 강세에 국내 블록체인주 요동치나",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517901",
+    "published_at": "2026-12-25T08:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517901_501880_5756_v150.jpg"
   },
   {
     "id": "66c8e4c0c3a6",
@@ -504,7 +517,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://d2bexvqicvt1jy.cloudfront.net/photos/2026/12/18/14c4f7bde62b4b35ac871ff006942632/thumb.jpg"
+    "image": ""
   },
   {
     "id": "9dbdec4681a8",
@@ -598,19 +611,6 @@
     "image": "https://www.vegannews.co.kr/data/photos/20261252/art_17981329800734.jpg"
   },
   {
-    "id": "0ec18258ab56",
-    "title": "일본 경악! 창원팀 파격 결정, 24세 국가대표 310억 전격 계약 왜 깜짝 ...",
-    "link": "https://www.mydaily.co.kr/page/view/2026122418523793150",
-    "published_at": "2026-12-25T01:41:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.mydaily.co.kr/photos/2026/09/30/2026093021120979897_x.jpg"
-  },
-  {
     "id": "a554b3a9bf7e",
     "title": "[단독]해킹 공포에 美연준 출신 등 모시기… 보안 임원 1년새 36% 늘어",
     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264979/2",
@@ -622,6 +622,19 @@
       "한화시스템"
     ],
     "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135265077.1.jpg"
+  },
+  {
+    "id": "0ec18258ab56",
+    "title": "일본 경악! 창원팀 파격 결정, 24세 국가대표 310억 전격 계약 왜 깜짝 ...",
+    "link": "https://www.mydaily.co.kr/page/view/2026122418523793150",
+    "published_at": "2026-12-25T01:41:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img.mydaily.co.kr/photos/2026/09/30/2026093021120979897_x.jpg"
   },
   {
     "id": "1d6be4a9f133",
