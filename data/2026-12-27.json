@@ -1,5 +1,57 @@
 [
   {
+    "id": "57440a429fcf",
+    "title": "삼성전자 100주에 53만원?…연말 배당일 하루 늦게 사면 결산배당 ‘0원...",
+    "link": "https://www.segye.com/newsView/20261228500521?OutUrl=naver",
+    "published_at": "2026-12-28T05:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.segye.com/content/image/2026/12/28/20261228500522.png"
+  },
+  {
+    "id": "22c122c21d17",
+    "title": "삼전·SK하닉 부진에 가려진 상승장…코스피 10종목 중 7종목 올랐다",
+    "link": "https://www.etoday.co.kr/news/view/2665329",
+    "published_at": "2026-12-28T05:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img.etoday.co.kr/pto_db/2026/12/20261227162732_2439458_1199_471.jpg"
+  },
+  {
+    "id": "355d8899b8c3",
+    "title": "코딩 못하는 한국女, AI팀장 됐다…구글이 귀하게 본 능력",
+    "link": "https://www.joongang.co.kr/article/25491171",
+    "published_at": "2026-12-28T04:56:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/37059f45-17e5-4634-8e0b-48126a029419.jpg"
+  },
+  {
+    "id": "4b76669ad7b0",
+    "title": "전자주총 시대, 빈틈없는 법률 안전망 짠다",
+    "link": "https://www.donga.com/news/Society/article/all/20261226/135264170/2",
+    "published_at": "2026-12-28T04:33:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135264168.3.png"
+  },
+  {
     "id": "010062b47db9",
     "title": "AI가 경쟁력… 전용 데이터센터 짓는 방산 기업들",
     "link": "https://www.chosun.com/economy/industry-company/2026/12/28/6W3KBYPGYRCOTAR6SQFGTNF7OQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -88,7 +140,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://img.hankyung.com/photo/202612/AD.46850455.1.jpg"
   },
   {
     "id": "df495c9e76fa",
@@ -855,7 +907,7 @@
     "keywords": [
       "한화시스템"
     ],
-    "image": ""
+    "image": "https://img.hankyung.com/photo/202612/01.46812049.1.jpg"
   },
   {
     "id": "ff15f7af57f0",
@@ -869,58 +921,6 @@
       "한화시스템"
     ],
     "image": "https://cphoto.asiae.co.kr/listimglink/1/2026122318491757110_1798019357.jpg"
-  },
-  {
-    "id": "de318c6d0eca",
-    "title": "[만나보니] [토스증권] 이영곤 센터장, 개미 대신 세계를 누비다",
-    "link": "https://news.dealsitetv.com/articles/180263",
-    "published_at": "2026-12-25T07:02:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://d2bexvqicvt1jy.cloudfront.net/photos/2026/12/18/14c4f7bde62b4b35ac871ff006942632/thumb.jpg"
-  },
-  {
-    "id": "9dbdec4681a8",
-    "title": "[CES 2027] K조선이 선택한 피지컬 AI…선박 블록 인식부터 용접까지",
-    "link": "http://www.popcornnews.net/news/articleView.html?idxno=144863",
-    "published_at": "2026-12-25T07:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.popcornnews.net/news/thumbnail/202612/144863_172282_2330_v150.jpg"
-  },
-  {
-    "id": "4dd3c2f3ed36",
-    "title": "‘4세 경영’ 막 올랐지만…바이오는 임상 난항·방산은 적자, 코오롱 이...",
-    "link": "https://biz.heraldcorp.com/article/10980162?ref=naver",
-    "published_at": "2026-12-25T06:31:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/24/news-p.v1.20261224.ba812394f870426b904cebe60cac70b2_P1.jpg"
-  },
-  {
-    "id": "d618b63dc544",
-    "title": "[2026 배터리 결산]① LG엔솔, EV 캐즘 넘어 ESS 승부수…AI 전력시장 선...",
-    "link": "https://www.asiatime.co.kr/article/20261224500269",
-    "published_at": "2026-12-25T06:02:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/24/.cache/512/20261224500263.jpg"
   },
   {
     "id": "806a2018e2c6",
