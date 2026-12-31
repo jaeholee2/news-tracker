@@ -1,5 +1,70 @@
 [
   {
+    "id": "2bcc6e57916e",
+    "title": "[2027 정미년 신년사] 전진선 양평군수",
+    "link": "https://www.ekn.kr/web/view.php?key=20270101027390366",
+    "published_at": "2027-01-01T02:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.ekn.kr/mnt/file/202701/news-p.v1.20270101.eb1b1e658f914b348db43058035d2906_R.jpg"
+  },
+  {
+    "id": "fc78d7f52a87",
+    "title": "삼성전자 일평균 거래 5.4%↓…SK하이닉스 3.2%↑",
+    "link": "https://www.kjdaily.com/article.php?aid=1798735800696855276",
+    "published_at": "2027-01-01T01:52:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://kjdaily.com/upimages/gisaimg/202701/01_696855.jpg"
+  },
+  {
+    "id": "b13ccfa3435c",
+    "title": "[Rebuild Korea 신년기획 | ①제조업]대기업 칸막이 허물고 신산업 개척",
+    "link": "https://www.newsway.co.kr/news/view?ud=2026121014374097256",
+    "published_at": "2027-01-01T00:04:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://nimage.newsway.co.kr/photo/2026/12/14/20261214009127_1200.png"
+  },
+  {
+    "id": "eac29b444a4f",
+    "title": "[신년사]전진선 양평군수 \"2027년, 100년 미래 향한 대전환 시작\"",
+    "link": "https://www.tournews21.com/news/articleView.html?idxno=151506",
+    "published_at": "2026-12-31T22:54:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.tournews21.com/news/photo/202612/151506_280388_251.jpg"
+  },
+  {
+    "id": "b3f469925cd9",
+    "title": "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682911",
+    "published_at": "2026-12-31T20:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.bloter.net/news/thumbnail/202612/682911_299039_1735_v150.jpg"
+  },
+  {
     "id": "b9ee810a328d",
     "title": "치솟던 금리 꺾였다…판 바뀐 회사채 연초효과 [크레딧 시그널]",
     "link": "https://www.edaily.co.kr/News/Read?newsId=03758886645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -91,19 +156,6 @@
     "image": "https://cdn.pinpointnews.co.kr/news/photo/202612/519758_503449_3721.png"
   },
   {
-    "id": "256bb8ad7db7",
-    "title": "\"유망 중소형주는 반도체 소부장…후성·티에스이·예스티 등 눈길\"",
-    "link": "https://www.hankyung.com/article/2026123139651",
-    "published_at": "2026-12-31T16:39:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://img.hankyung.com/photo/202612/AA.46896584.1.jpg"
-  },
-  {
     "id": "2fa3f056a911",
     "title": "\"MS·알파벳·AMD·스페이스X, 글로벌 AI주 강세 계속될 것\"",
     "link": "https://www.hankyung.com/article/2026123139661",
@@ -117,17 +169,17 @@
     "image": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
   },
   {
-    "id": "afaf1f2063eb",
-    "title": "[신년사] 전진선 양평군수, 2027년 양평 대전환…4대 군정 비전 제시",
-    "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727353",
-    "published_at": "2026-12-31T16:16:00+09:00",
+    "id": "256bb8ad7db7",
+    "title": "\"유망 중소형주는 반도체 소부장…후성·티에스이·예스티 등 눈길\"",
+    "link": "https://www.hankyung.com/article/2026123139651",
+    "published_at": "2026-12-31T16:39:00+09:00",
     "sources": [
       "Naver"
     ],
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://cdn.newstown.co.kr/news/thumbnail/202612/727353_684367_4911_v150.jpg"
+    "image": "https://img.hankyung.com/photo/202612/AA.46896584.1.jpg"
   },
   {
     "id": "31b5767d5537",
@@ -260,19 +312,6 @@
     "image": "https://cdn.gamemeca.com/gmdata/0001/786/691/gm638082_thumb____.webp"
   },
   {
-    "id": "e3c0cf21bbb4",
-    "title": "[온실가스 100만톤클럽 시즌4] 감축실적 널뛰는 석유화학, 온열질환 9만...",
-    "link": "https://www.newspenguin.com/news/articleView.html?idxno=22665",
-    "published_at": "2026-12-31T14:10:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.newspenguin.com/news/thumbnail/202612/22665_66232_5035_v150.jpg"
-  },
-  {
     "id": "f7e5e6266775",
     "title": "올해 집값 상승률 1위 '동탄'…연말에도 신고가 행진",
     "link": "https://www.newsis.com/view/NISX20261231_0003931179",
@@ -284,6 +323,19 @@
       "한화시스템"
     ],
     "image": "https://img1.newsis.com/2026/07/21/NISI20260721_0021372416_web.jpg"
+  },
+  {
+    "id": "e3c0cf21bbb4",
+    "title": "[온실가스 100만톤클럽 시즌4] 감축실적 널뛰는 석유화학, 온열질환 9만...",
+    "link": "https://www.newspenguin.com/news/articleView.html?idxno=22665",
+    "published_at": "2026-12-31T14:10:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.newspenguin.com/news/thumbnail/202612/22665_66232_5035_v150.jpg"
   },
   {
     "id": "b390665662ca",
@@ -416,19 +468,6 @@
     "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/31/.cache/512/20261231500155.png"
   },
   {
-    "id": "e265f45df161",
-    "title": "롯데이노베이트 EVSIS, 자체 플랫폼 앞세워 충전 운영 시장 공략",
-    "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197250",
-    "published_at": "2026-12-31T11:24:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://www.wikileaks-kr.org/news/thumbnail/202612/197250_217910_5837_v150.jpg"
-  },
-  {
     "id": "251017bf7cef",
     "title": "주주환원 열풍…‘100조’ 자사주 매입·소각",
     "link": "https://biz.heraldcorp.com/article/10985197?ref=naver",
@@ -440,6 +479,19 @@
       "한화시스템"
     ],
     "image": "https://wimg.heraldcorp.com"
+  },
+  {
+    "id": "e265f45df161",
+    "title": "롯데이노베이트 EVSIS, 자체 플랫폼 앞세워 충전 운영 시장 공략",
+    "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197250",
+    "published_at": "2026-12-31T11:24:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://www.wikileaks-kr.org/news/thumbnail/202612/197250_217910_5837_v150.jpg"
   },
   {
     "id": "82d62a077963",
@@ -715,19 +767,6 @@
     "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/31/.cache/512/20261231500011.jpg"
   },
   {
-    "id": "6c321cb4a123",
-    "title": "반도체 100조 잭팟부터 아시아나 퇴장까지…올해 10대 뉴스 [2026 산업 결...",
-    "link": "https://www.kukinews.com/article/view/kuk202612210157?mtm_campaign=naver",
-    "published_at": "2026-12-31T06:02:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": ""
-  },
-  {
     "id": "09b92835a19e",
     "title": "[2026 유통결산잇슈] 악재 겹친 유통·식품…세계로 뻗은 K바이오",
     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100009",
@@ -739,6 +778,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5100009_2096908_31.jpg"
+  },
+  {
+    "id": "6c321cb4a123",
+    "title": "반도체 100조 잭팟부터 아시아나 퇴장까지…올해 10대 뉴스 [2026 산업 결...",
+    "link": "https://www.kukinews.com/article/view/kuk202612210157?mtm_campaign=naver",
+    "published_at": "2026-12-31T06:02:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": ""
   },
   {
     "id": "24cc2b26ba19",
@@ -754,19 +806,6 @@
     "image": "https://img.hankyung.com/photo/202612/AA.46888515.1.jpg"
   },
   {
-    "id": "26e777f54d9b",
-    "title": "웹툰 소액결제가 만드는 거대한 경제 [서범강의 WEBTOONOMICS]",
-    "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55297",
-    "published_at": "2026-12-31T06:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.fortunekorea.co.kr/news/thumbnail/202612/55297_49783_4114_v150.jpg"
-  },
-  {
     "id": "31f1ce2bfb4f",
     "title": "[거수기 이사회⑥] 내부거래만 1,200억원 셀트리온·셀트리온제약 양쪽...",
     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221665",
@@ -778,6 +817,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.srtimes.kr/news/thumbnail/202612/221665_226787_4033_v150.jpg"
+  },
+  {
+    "id": "26e777f54d9b",
+    "title": "웹툰 소액결제가 만드는 거대한 경제 [서범강의 WEBTOONOMICS]",
+    "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55297",
+    "published_at": "2026-12-31T06:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.fortunekorea.co.kr/news/thumbnail/202612/55297_49783_4114_v150.jpg"
   },
   {
     "id": "c44a5061cc2e",
@@ -871,19 +923,6 @@
     "image": "https://img.tf.co.kr/article/home/2026/12/23/20263428179863666900.jpg"
   },
   {
-    "id": "f089dafc9768",
-    "title": "[심층취재] 찬바람 부는 코스피속 독주…우주·방산·로봇 ETF가 쓴 12월...",
-    "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99435",
-    "published_at": "2026-12-31T00:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.thefairnews.co.kr/news/thumbnail/202612/99435_147063_411_v150.jpg"
-  },
-  {
     "id": "40fd28c627b0",
     "title": "[긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어",
     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312",
@@ -897,29 +936,16 @@
     "image": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3089312_132210_218_v150.jpg"
   },
   {
-    "id": "3634a6c346ff",
-    "title": "삼성전자·SK하이닉스 거래대금 1.4조원 줄었다",
-    "link": "https://www.kjdaily.com/article.php?aid=1798637336696790276",
-    "published_at": "2026-12-30T22:28:00+09:00",
+    "id": "f089dafc9768",
+    "title": "[심층취재] 찬바람 부는 코스피속 독주…우주·방산·로봇 ETF가 쓴 12월...",
+    "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99435",
+    "published_at": "2026-12-31T00:00:00+09:00",
     "sources": [
       "Naver"
     ],
     "keywords": [
       "한화시스템"
     ],
-    "image": "https://kjdaily.com/upimages/gisaimg/202612/30_696790.jpg"
-  },
-  {
-    "id": "8bdbf9800d0e",
-    "title": "[주간 증권가] 코스피 한 주간 1.31% 내려 5,170선...코스닥 5.68% 반등, 삼...",
-    "link": "https://www.thebigdata.co.kr/view.php?ud=202612301807166354d0a8833aad_23",
-    "published_at": "2026-12-30T21:52:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261230180942042060d0a8833aad1230188205.jpg&nmt=23"
+    "image": "https://cdn.thefairnews.co.kr/news/thumbnail/202612/99435_147063_411_v150.jpg"
   }
 ]
