@@ -1,5 +1,148 @@
 [
   {
+    "id": "45be1f7a151a",
+    "title": "FIA, 비용 절감을 위한 프로젝트 ‘글로벌 카트’ 공개",
+    "link": "https://www.sportsseoul.com/news/read/1660080?ref=naver",
+    "published_at": "2027-01-01T15:31:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://file.sportsseoul.com/news/cms/2027/01/01/news-p.v1.20270101.600e2b2ff4904c33b9a31236ce22320c_T1.jpg"
+  },
+  {
+    "id": "24b8556ef1c1",
+    "title": "美국방부, 삼성SDI 협력사에 3315억 원 대출 약정",
+    "link": "https://www.kpinews.kr/newsView/1065582143428694",
+    "published_at": "2027-01-01T12:07:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://kpinews.kr/data/upi/image/2027/01/01/p1065582143428694_513_thum.jpg"
+  },
+  {
+    "id": "9d9d8aff4ba4",
+    "title": "\"삼성전자도 SK하이닉스도 아니었다\"…'킹산직' 만족도 1위는 기아",
+    "link": "https://www.thepublic.kr/news/articleView.html?idxno=333996",
+    "published_at": "2027-01-01T11:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.thepublic.kr/news/photo/202612/333996_338831_736.jpg"
+  },
+  {
+    "id": "8c095b185281",
+    "title": "[신년사] 전진선 양평군수, 2027년 '매력양평' 4대 방향 제시",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798512",
+    "published_at": "2027-01-01T11:16:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.gukjenews.com/news/photo/202701/3798512_3988218_642.jpg"
+  },
+  {
+    "id": "c845c7abc540",
+    "title": "전진선 양평군수 \"미래를 바꾸는 대전환의 해\"[신년사]",
+    "link": "https://www.newsis.com/view/NISX20270101_0003932202",
+    "published_at": "2027-01-01T10:40:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://img1.newsis.com/2027/01/01/NISI20270101_0002339667_web.jpg"
+  },
+  {
+    "id": "e3d6c3affd80",
+    "title": "[BDN MZ지수] 삼성, 주요 그룹중 2026년 '2030지수' 1위...\"삼성스토어 방...",
+    "link": "https://www.thebigdata.co.kr/view.php?ud=202701010923043731d0a8833aad_23",
+    "published_at": "2027-01-01T10:12:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20270101092318086690d0a8833aad1230188205.jpg&nmt=23"
+  },
+  {
+    "id": "ece749af2b42",
+    "title": "전진선 양평군수 “2027년, 양평 미래 대전환의 해로”",
+    "link": "http://www.breaknews.com/1266212",
+    "published_at": "2027-01-01T09:56:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": ""
+  },
+  {
+    "id": "d743801ff90a",
+    "title": "맘스터치, 日서 소자본·고매출 전략…\"11개점 EBITDA율 8.3% 전망\"",
+    "link": "http://www.iminju.net/news/articleView.html?idxno=174854",
+    "published_at": "2027-01-01T09:26:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.iminju.net/news/thumbnail/202612/174854_188985_1529_v150.jpg"
+  },
+  {
+    "id": "ab526eb33e80",
+    "title": "전진선 양평군수 \"2027년, 양평 100년 미래 향한 대전환의 해\"",
+    "link": "https://www.eroun.net/news/articleView.html?idxno=101340",
+    "published_at": "2027-01-01T09:08:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.eroun.net/news/thumbnail/202701/101340_160169_511_v150.jpg"
+  },
+  {
+    "id": "68a7f2697cad",
+    "title": "전진선 양평군수 \"2027년, 100년 미래 성장 기반 마련\"",
+    "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299227&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+    "published_at": "2027-01-01T09:01:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://ojsfile.ohmynews.com/CT_T_IMG/2027/0101/IE003718068_LT.jpg"
+  },
+  {
+    "id": "a42027f41633",
+    "title": "전진선 양평군수 신년사",
+    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510907",
+    "published_at": "2027-01-01T09:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2510907_1359570_4945_v150.jpg"
+  },
+  {
     "id": "5b0d4187f8d0",
     "title": "[기업이 만드는 미래 下] 일자리 늘리고 협력사와 나누고…동반 성장의...",
     "link": "https://www.banronbodo.com/news/articleView.html?idxno=33635",
@@ -65,19 +208,6 @@
     "image": "https://cdn.pinpointnews.co.kr/news/photo/202701/519837_503516_4040.jpg"
   },
   {
-    "id": "bae40125fb4d",
-    "title": "머스크 자산 1260조원…세계 최고 부자와 2위 격차는?",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519836",
-    "published_at": "2027-01-01T07:36:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.pinpointnews.co.kr/news/photo/202701/519836_503515_3454.jpg"
-  },
-  {
     "id": "fed37f485b79",
     "title": "[김대영의 방산인사이드] 공군 '이동형 장거리레이더', 국산화가 답",
     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201349",
@@ -89,6 +219,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7201349_261244_3011_v150.jpg"
+  },
+  {
+    "id": "bae40125fb4d",
+    "title": "머스크 자산 1260조원…세계 최고 부자와 2위 격차는?",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519836",
+    "published_at": "2027-01-01T07:36:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.pinpointnews.co.kr/news/photo/202701/519836_503515_3454.jpg"
   },
   {
     "id": "26e81db6d2bd",
@@ -130,19 +273,6 @@
     "image": "https://cdn.koscaj.com/news/thumbnail/202612/328312_76313_3551_v150.jpg"
   },
   {
-    "id": "76bae696f81f",
-    "title": "[인생2막, 연륜의 재발견-①베테랑 CEO] 귀환…미래 바꾼 노련한 승부사",
-    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096920",
-    "published_at": "2027-01-01T07:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5096920_2094977_1833.png"
-  },
-  {
     "id": "da89b4443521",
     "title": "[2027 증시 전망] 반도체 독주 이어질까…새해 눈여겨볼 유망 업종은",
     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294877",
@@ -154,6 +284,19 @@
       "한화시스템"
     ],
     "image": "https://cdn.goodkyung.com/news/thumbnail/202612/294877_270491_353_v150.jpg"
+  },
+  {
+    "id": "76bae696f81f",
+    "title": "[인생2막, 연륜의 재발견-①베테랑 CEO] 귀환…미래 바꾼 노련한 승부사",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096920",
+    "published_at": "2027-01-01T07:00:00+09:00",
+    "sources": [
+      "Naver"
+    ],
+    "keywords": [
+      "한화시스템"
+    ],
+    "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5096920_2094977_1833.png"
   },
   {
     "id": "efdd9407b11f",
@@ -908,70 +1051,5 @@
       "한화시스템"
     ],
     "image": "https://img.etoday.co.kr/pto_db/2026/12/20261231084026_2441503_657_557.png"
-  },
-  {
-    "id": "d098cc5b3968",
-    "title": "퇴직연금 투자 ETF 옥석 가리기(2)",
-    "link": "https://www.globalepic.co.kr/view.php?ud=2026123108233974717cc35ccc5c_29",
-    "published_at": "2026-12-31T08:40:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612310824190247107cc35ccc5c112222163195.jpg&nmt=29"
-  },
-  {
-    "id": "c71f1505088c",
-    "title": "[코스피·코스닥, 대우건설 삼성SDI HD현대일렉트릭 포스코퓨처엠 삼성...",
-    "link": "https://www.public25.com/news/articleView.html?idxno=61419",
-    "published_at": "2026-12-31T08:14:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": "https://cdn.public25.com/news/photo/202612/61419_60268_1151.jpg"
-  },
-  {
-    "id": "ea5607394ac4",
-    "title": "[Who Is ?] 함영주 하나금융지주 대표이사 회장",
-    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454877",
-    "published_at": "2026-12-31T07:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": ""
-  },
-  {
-    "id": "093e1c49cb4d",
-    "title": "[Who Is ?] 정용진 신세계그룹 회장",
-    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455000",
-    "published_at": "2026-12-31T07:00:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": ""
-  },
-  {
-    "id": "57b0c13e016d",
-    "title": "[IMF 30년]① '덩치'서 '체력'으로…수출 1조달러 한국 다시 시험대",
-    "link": "https://www.news1.kr/industry/general-industry/6403259",
-    "published_at": "2026-12-31T06:30:00+09:00",
-    "sources": [
-      "Naver"
-    ],
-    "keywords": [
-      "한화시스템"
-    ],
-    "image": ""
   }
 ]
